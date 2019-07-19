@@ -14,25 +14,24 @@ With this major release we have added a new communication framework to improve t
 * Remove dependency of tk-framework-atf
 * Make tk-framework-locking an optional dependency
 * Change hooks from tk-multi-breakdown, tk-multi-loader2, tk-multi-snapshot, tk-multi-workfiles2 and tk-multi-shotgunpanel to match existing Shotgun tk-default-config2 hook structure
-* Removed the about app and created software_credits files in each app/engine/framework:
-* Cleanup confusing messages in logs in DEBUG mode while using Alias Publish
-* Publisher lists one item five times
+* Removed the about app and created software_credits files in each app/engine/framework repo
+* Cleanup messages in Publish logs while in DEBUG mode
 * Add sg_uploaded_movie for each Version from Publisher via Alias & VRED
 * Modified WREF Publish Description in Publish hooks
 * Remove "Screening Room..." options in Alias
-* Publish Hooks do not work when publishing to permission restricted directory
-* Remove "Import into a New Scene" action in tk-multi-loader2 [SHOT-3010]
-* Added Task to Shotgun Notes when publishing annotations and variants from Alias
+* Improve Publish Hooks to support when publishing to a permission restricted directory
+* Remove "Import into a New Scene" action in tk-multi-loader2
+* Linked Task to Notes when publishing annotations and variants from Alias
 
 **Fixed Bugs:**
 
 * Fixed some bugs related with the locking framework:
-* Unable to save file to Shotgun after publishing 
-* Opening a file in Alias fails if using default file_usage_hook
+    * Unable to save file to Shotgun after publishing 
+    * Opening a file in Alias fails if using default file_usage_hook
 * Failed to Publish file with external references
 * Failed to publish file with variants
 * Failed to save file with external references
-* Alias alternatives don't update when using the Breakdown app
+* Alias Alternatives don't update when updating a reference using the Scene Breakdown app
 * Redraw Alias viewport when a "Scene Breakdown Update Selected" completes to show the changes
 
 
