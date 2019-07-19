@@ -40,30 +40,20 @@ As mentioned above, once the context of your scene has been set (by opening or s
 
 Snapshot: Opens the Snapshot dialog to create a quick backup of the current scene. Enter a description, click inside the Take a Snapshot area, then click the Create Snapshot button. Once the snapshot is created, a Success! message should appear. Either view your snapshot history or click Close. 
 
-## Snapshot ([tk-multi-snapshot](https://github.com/shotgunsoftware/tk-multi-snapshot))
+### Snapshot ([tk-multi-snapshot](https://github.com/shotgunsoftware/tk-multi-snapshot))
 ![](https://help.autodesk.com/cloudhelp/2020/ENU/Alias-Shotgun/images/ShotgunSnapshot.png)
 
 
 
-## Publish (tk-multi-publish2)
+### Publish ([https://github.com/shotgunsoftware/tk-multi-publish2](tk-multi-publish2))
 Publish: Opens the Publish dialog for publishing the file to Shotgun, which can then be used by artists downstream. For more information, see The Publisher. 
 ![](https://help.autodesk.com/cloudhelp/2020/ENU/Alias-Shotgun/images/ShotgunPublish.png)
 
 
-## Loader ([https://github.com/shotgunsoftware/tk-multi-loader2](tk-multi-loader2))
+### Loader ([https://github.com/shotgunsoftware/tk-multi-loader2](tk-multi-loader2))
 Load: Opens the Content Loader app, along with instructional slides explaining how it works. For more information, see The Loader. 
 ![](https://help.autodesk.com/cloudhelp/2020/ENU/Alias-Shotgun/images/ShotgunLoader.png)
 
-## Scene Breakdown
+### Scene Breakdown ((tk-multi-breakdown)[https://github.com/shotgunsoftware/tk-multi-breakdown])
 Scene Breakdown: Opens the Breakdown dialog, which displays a list of referenced (WREF References) content, along with what in the scene is out-of-date. Select one or more items and click Update Selected to switch and use the latest version of the content. For more information, see Scene Breakdown.
 ![](https://help.autodesk.com/cloudhelp/2020/ENU/Alias-Shotgun/images/ShotgunBreakdown.png)
-
-
-Scene Snapshot: Contains the following apps:
-
-Snapshot: (Same as the Snapshot app mentioned above) Opens the Snapshot dialog to create a quick backup of the current scene. Enter a description, click inside the Take a Snapshot area, then click the Create Snapshot button. Once the snapshot is created, a Success! message should appear. Either view your snapshot history or click Close. 
-
-Snapshot History: Opens the Snapshot History dialog to view a list of all snapshots of the current open file. To return to a previous version, select it, then click Restore. To create a snapshot, click New Snapshot. When finished, click Close. 
-
-Tip: Another way to access the Snapshot History app is to click the View Snapshot History button from the Snapshot dialog.
-
