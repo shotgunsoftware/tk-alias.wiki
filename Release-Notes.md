@@ -13,14 +13,12 @@ With this major release we have added a new communication framework to improve t
 * Replaced Alias communication protocol with Shotgun using pybind11 a library very simiilar to boost:
 * Remove dependency of tk-framework-atf
 * Make tk-framework-locking an optional dependency
-* Added menu separators
 * Change hooks from tk-multi-breakdown, tk-multi-loader2, tk-multi-snapshot, tk-multi-workfiles2 and tk-multi-shotgunpanel to match existing Shotgun tk-default-config2 hook structure
 * Removed the about app and created software_credits files in each app/engine/framework:
-* Alias Publish in DEBUG mode misleading messages
-* Redraw Alias viewport when Scene Breakdown Update selected
+* Cleanup confusing messages in logs in DEBUG mode while using Alias Publish
 * Publisher lists one item five times
 * Add sg_uploaded_movie for each Version from Publisher via Alias & VRED
-* Modify WREF Publish Description
+* Modified WREF Publish Description in Publish hooks
 * Remove "Screening Room..." options in Alias
 * Publish Hooks do not work when publishing to permission restricted directory
 * Remove "Import into a New Scene" action in tk-multi-loader2 [SHOT-3010]
@@ -34,7 +32,9 @@ With this major release we have added a new communication framework to improve t
 * Failed to Publish file with external references
 * Failed to publish file with variants
 * Failed to save file with external references
-* Alias alternatives don't update when using the Breakdown app [SHOT-2757]
+* Alias alternatives don't update when using the Breakdown app
+* Redraw Alias viewport when a "Scene Breakdown Update Selected" completes to show the changes
+
 
 
 Avoid multiple popups for notification in loader2 [SHOT-2959]
