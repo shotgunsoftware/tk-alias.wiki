@@ -16,7 +16,7 @@ With this major release we have added a new communication framework to improve t
 * Change hooks from tk-multi-breakdown, tk-multi-loader2, tk-multi-snapshot, tk-multi-workfiles2 and tk-multi-shotgunpanel to match existing Shotgun tk-default-config2 hook structure
 * Removed the about app and created software_credits files in each app/engine/framework repo
 * Cleanup messages in Publish logs while in DEBUG mode
-* Add sg_uploaded_movie for each Version from Publisher via Alias & VRED
+* Add sg_uploaded_movie for each Version created from Alias Publish
 * Modified WREF Publish Description in Publish hooks
 * Remove "Screening Room..." options in Alias
 * Improve Publish Hooks to support when publishing to a permission restricted directory
