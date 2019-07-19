@@ -15,23 +15,17 @@ is opened. The details relating to how the Alias project is set based on a file 
 configured in the configuration file, using the template system.
 
 
-# Working with Shotgun
+# Working with tk-alias
 
 The Alias application family (Design, Surface, and AutoStudio) supports a Shotgun integration to fit the needs of all sized automotive design studios.
 
-
-
-
-Shotgun menu (Alias engine)
 When Alias opens, a Shotgun menu (the Alias engine) is added to the menu bar.
 ![](https://help.autodesk.com/cloudhelp/2020/ENU/Alias-Shotgun/images/ShotgunMenu.png)
 
 The Shotgun Menu's Default Apps
-Use the Shotgun menu (also referred to as the Alias integration engine) to access a default set of apps.
+Use the Shotgun menu to access a default set of apps.
 
-Need to open a file? Use Shotgun > File Open. This takes you to your tasks, where you can select a file to work on.
-Need to save a file? Use Shotgun > File Save. This saves it and updates the Shotgun linked information.
-Use this default set of apps for opening and saving files, publishing work, and getting Shotgun information through the Shotgun Panel. Once a file is modified (opened or saved) and the context of the scene is set, more apps will appear under the Shotgun menu.
+
 
 When you first access the Shotgun menu, the top entry in the Shotgun menu will be your current project. Select it to access these default apps:
 
@@ -97,15 +91,17 @@ As mentioned above, once the context of your scene has been set (by opening or s
 
 Snapshot: Opens the Snapshot dialog to create a quick backup of the current scene. Enter a description, click inside the Take a Snapshot area, then click the Create Snapshot button. Once the snapshot is created, a Success! message should appear. Either view your snapshot history or click Close. 
 
-Shotgun's Snapshot dialog
+Snapshot dialog
+![](https://help.autodesk.com/cloudhelp/2020/ENU/Alias-Shotgun/images/ShotgunSnapshot.png)
 
-File Save: (Same as the Shotgun > File Save app) Opens the File Save dialog to name the file, version it, then save it, updating the Shotgun linked information. 
+*File Save dialog (tk-multi-workfiles2)*
+![](https://help.autodesk.com/cloudhelp/2020/ENU/Alias-Shotgun/images/ShotgunFileSave.png)
 
-Shotgun's File Save dialog
-
+*Shotgun's Publish dialog*
 Publish: Opens the Publish dialog for publishing the file to Shotgun, which can then be used by artists downstream. For more information, see The Publisher. 
+![](https://help.autodesk.com/cloudhelp/2020/ENU/Alias-Shotgun/images/ShotgunPublish.png)
 
-Shotgun's Publish dialog
+
 
 Load: Opens the Content Loader app, along with instructional slides explaining how it works. For more information, see The Loader. 
 
