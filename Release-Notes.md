@@ -10,6 +10,7 @@ questions about a particular release, don't hesitate to contact our support team
 With this major release we have added a new communication framework to improve the overall speed and resiliency between Alias and Shotgun. We have also addressed some cleanup and consistency with the rest of toolkit and fixed some customer bugs.
 
 **Features/Polish:**
+* Replaced Alias communication protocol with Shotgun using pybind11 a library very simiilar to boost:
 * Remove dependency of tk-framework-atf
 * Make tk-framework-locking an optional dependency
 * Added menu separators
@@ -23,17 +24,16 @@ With this major release we have added a new communication framework to improve t
 * Remove "Screening Room..." options in Alias
 * Publish Hooks do not work when publishing to permission restricted directory
 * Remove "Import into a New Scene" action in tk-multi-loader2 [SHOT-3010]
+* Added Task to Shotgun Notes when publishing annotations and variants from Alias
 
 **Fixed Bugs:**
 
 * Fixed some bugs related with the locking framework:
 * Unable to save file to Shotgun after publishing 
 * Opening a file in Alias fails if using default file_usage_hook
-* Replaced Alias communication protocol with Shotgun using pybind11 a library very simiilar to boost:
 * Failed to Publish file with external references
 * Failed to publish file with variants
 * Failed to save file with external references
-* Added context task to notes when publishing annotations and variants
 * Alias alternatives don't update when using the Breakdown app [SHOT-2757]
 
 
