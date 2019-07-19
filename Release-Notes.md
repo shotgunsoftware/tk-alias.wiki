@@ -13,12 +13,7 @@ With this major release we have added a new communication framework to improve t
 * Remove dependency of tk-framework-atf
 * Make tk-framework-locking an optional dependency
 * Added menu separators
-* Change hooks from:
-    * tk-multi-breakdown
-    * tk-multi-loader2
-    * tk-multi-snapshot
-    * tk-multi-workfiles2
-    * tk-multi-shotgunpanel...to match existing Shotgun tk-default-config2 hook structure
+* Change hooks from tk-multi-breakdown, tk-multi-loader2, tk-multi-snapshot, tk-multi-workfiles2 and tk-multi-shotgunpanel to match existing Shotgun tk-default-config2 hook structure
 * Removed the about app and created software_credits files in each app/engine/framework:
 * Alias Publish in DEBUG mode misleading messages
 * Redraw Alias viewport when Scene Breakdown Update selected
