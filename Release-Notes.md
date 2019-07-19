@@ -10,7 +10,7 @@ questions about a particular release, don't hesitate to contact our support team
 With this major release we have added a new communication framework to improve the overall speed and resiliency between Alias and Shotgun. We have also addressed some cleanup and consistency with the rest of toolkit and fixed some customer bugs.
 
 **Features/Polish:**
-* Replaced Alias communication protocol with Shotgun using pybind11 a library very simiilar to boost:
+* Replaced Alias communication protocol with Shotgun using pybind11 library
 * Remove dependency of tk-framework-atf
 * Make tk-framework-locking an optional dependency
 * Change hooks from tk-multi-breakdown, tk-multi-loader2, tk-multi-snapshot, tk-multi-workfiles2 and tk-multi-shotgunpanel to match existing Shotgun tk-default-config2 hook structure
