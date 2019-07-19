@@ -19,15 +19,11 @@ configured in the configuration file, using the template system.
 
 The Alias application family (Design, Surface, and AutoStudio) supports a Shotgun integration to fit the needs of all sized automotive design studios.
 
-To begin working in Alias using the Shotgun integration, once you've signed into Shotgun, in the Studio or Automotive section of Shotgun Desktop, click the Alias icon. This will launch Alias through Shotgun.
 
-Shotgun Desktop
 
-Note: If you've already used Alias with Shotgun, an Alias icon also appears in the Recent section.
-
-When Alias opens, a Shotgun menu (the Alias engine) is added to the menu bar.
 
 Shotgun menu (Alias engine)
+When Alias opens, a Shotgun menu (the Alias engine) is added to the menu bar.
 ![](https://help.autodesk.com/cloudhelp/2020/ENU/Alias-Shotgun/images/ShotgunMenu.png)
 
 The Shotgun Menu's Default Apps
@@ -53,13 +49,14 @@ Work Area Info (technical tool): Shows the current work context, a breakdown o
 
 Click the tabs at the bottom to switch from one to the next. Click the arrow at the top to expose more information on the Shotgun Pipeline Toolkit and your current work area. Use the buttons along the side to jump to the file system, reload the engine and apps, or access documentation and support. 
 
-File Open: Opens the File Open Shotgun dialog, where you can search for and select working files sorted by the Tasks you are assigned. Use it to open and manage all your daily working files.
+*File Open*: Opens the File Open Shotgun dialog, where you can search for and select working files sorted by the Tasks you are assigned. Use it to open and manage all your daily working files.
 
 Once you've used File Open, the top menu entry changes to a Shotgun contextual name, plus project name. Shotgun looks at the current thing you're working on, such as a task or asset to create the contextual name, then appends it with the project name.
 
 Tip: Mouse over an asset to the left to see its notes.
+![](https://help.autodesk.com/cloudhelp/2020/ENU/Alias-Shotgun/images/ShotgunFileOpen.png)
 
-Shotgun's File Open window
+# Shotgun's File Open window
 
 Use the My Tasks and Assets tabs to see all your assigned tasks and browse for assets. To the right, use these tabs to view all files, working or published files associated with what is selected to the left.
 
@@ -93,8 +90,8 @@ Shotgun Panel: Opens the Shotgun Panel, which is a small and lightweight windo
 
 Shotgun Workfiles: Contains two options: File Open and File Save. 
 
-The Shotgun Menu's Other Apps 
-Shotgun's menu with other apps displayed
+#The Shotgun Menu's Other Apps 
+![](https://help.autodesk.com/cloudhelp/2020/ENU/Alias-Shotgun/images/ShotgunOtherApps.png)
 
 As mentioned above, once the context of your scene has been set (by opening or saving a scene), more apps appear under the engine, such as:
 
