@@ -24,57 +24,12 @@ When Alias opens, a Shotgun menu (the Alias engine) is added to the menu bar.
 
 The Shotgun Menu's Default Apps
 Use the Shotgun menu to access a default set of apps.
-
-
-
-When you first access the Shotgun menu, the top entry in the Shotgun menu will be your current project. Select it to access these default apps:
-
-Jump to Shotgun: Opens the project's Overview page in the Shotgun Web App. 
-
-Jump to File System: Opens a file browser for that project to access folders, such as assets, editorial, reference, and sequences.
-
-Jump to Screening Room Web Player: Opens the Screening Room web player for reviewing work.
-
-The current shot and assets are loaded. See submitted versions in context or review different submitted variations from inside the content creation application (such as Alias). For more information on the Screening Room, see Screening Room. 
-
-Open Log Folder: Opens the Shotgun Logs folder, containing log files for the software used. For example, if you used Alias, there will be a tk-alias text file. 
-
-Work Area Info (technical tool): Shows the current work context, a breakdown of all currently running apps, plus all settings and configurations for the currently running Shotgun Apps.
-
-Click the tabs at the bottom to switch from one to the next. Click the arrow at the top to expose more information on the Shotgun Pipeline Toolkit and your current work area. Use the buttons along the side to jump to the file system, reload the engine and apps, or access documentation and support. 
-
-*File Open*: Opens the File Open Shotgun dialog, where you can search for and select working files sorted by the Tasks you are assigned. Use it to open and manage all your daily working files.
-
-Once you've used File Open, the top menu entry changes to a Shotgun contextual name, plus project name. Shotgun looks at the current thing you're working on, such as a task or asset to create the contextual name, then appends it with the project name.
-
-Tip: Mouse over an asset to the left to see its notes.
 ![](https://help.autodesk.com/cloudhelp/2020/ENU/Alias-Shotgun/images/ShotgunFileOpen.png)
 
 # Shotgun's File Open window
 
 Use the My Tasks and Assets tabs to see all your assigned tasks and browse for assets. To the right, use these tabs to view all files, working or published files associated with what is selected to the left.
 
-Use the All Versions box to access previous versions of files.
-
-All Versions
-
-This displays all versions of the selected asset or task. Right-click a file to access options for:
-
-opening the file
-
-continuing work on a file
-
-open a file from the Publish Area
-
-continuing work from the Publish Area
-
-accessing a previous version and doing any of the above
-
-creating a file
-
-accessing the file system
-
-showing the published version in the file system or Shotgun
 
 When finished, click Open to open the file in the engine's application.
 
@@ -94,7 +49,7 @@ Snapshot: Opens the Snapshot dialog to create a quick backup of the current scen
 Snapshot dialog
 ![](https://help.autodesk.com/cloudhelp/2020/ENU/Alias-Shotgun/images/ShotgunSnapshot.png)
 
-*File Save dialog (tk-multi-workfiles2)*
+*File Save dialog ([tk-multi-workfiles2](https://github.com/shotgunsoftware/tk-multi-workfiles2/wiki/Documentation))*
 ![](https://help.autodesk.com/cloudhelp/2020/ENU/Alias-Shotgun/images/ShotgunFileSave.png)
 
 *Shotgun's Publish dialog*
