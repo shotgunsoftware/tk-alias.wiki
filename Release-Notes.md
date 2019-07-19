@@ -6,6 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v2.0.0
 
 **Whats New:**
+
 With this major release we have added a new communication framework to improve the overall speed and resiliency between Alias and Shotgun. We have also addressed some cleanup and consistency with the rest of toolkit and fixed some customer bugs.
 
 **Features/Polish:**
