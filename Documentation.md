@@ -24,16 +24,17 @@ When Alias opens, a Shotgun menu (the Alias engine) is added to the menu bar.
 
 The Shotgun Menu's Default Apps
 Use the Shotgun menu to access a default set of apps.
-![](https://help.autodesk.com/cloudhelp/2020/ENU/Alias-Shotgun/images/ShotgunFileOpen.png)
 
-# Shotgun's File Open window
+
+
+
+# File Open and Save ([tk-multi-workfiles2](https://github.com/shotgunsoftware/tk-multi-workfiles2/wiki/Documentation))
 
 Use the My Tasks and Assets tabs to see all your assigned tasks and browse for assets. To the right, use these tabs to view all files, working or published files associated with what is selected to the left.
+![](https://help.autodesk.com/cloudhelp/2020/ENU/Alias-Shotgun/images/ShotgunFileOpen.png)
 
+![](https://help.autodesk.com/cloudhelp/2020/ENU/Alias-Shotgun/images/ShotgunFileSave.png)
 
-When finished, click Open to open the file in the engine's application.
-
-About: Opens the Shotgun About box that lists attributes for third-party libraries used in Shotgun. 
 
 Shotgun Panel: Opens the Shotgun Panel, which is a small and lightweight window for accessing all information stored in Shotgun related to your current project, without ever leaving the application you’re working in. Easily access task information, the activity stream, notes, tasks, versions, and published files from Shotgun. Review versions sent by teammates, reply to notes, create new tasks, and search the Shotgun site. 
 
@@ -49,8 +50,7 @@ Snapshot: Opens the Snapshot dialog to create a quick backup of the current scen
 Snapshot dialog
 ![](https://help.autodesk.com/cloudhelp/2020/ENU/Alias-Shotgun/images/ShotgunSnapshot.png)
 
-*File Save dialog ([tk-multi-workfiles2](https://github.com/shotgunsoftware/tk-multi-workfiles2/wiki/Documentation))*
-![](https://help.autodesk.com/cloudhelp/2020/ENU/Alias-Shotgun/images/ShotgunFileSave.png)
+
 
 *Shotgun's Publish dialog*
 Publish: Opens the Publish dialog for publishing the file to Shotgun, which can then be used by artists downstream. For more information, see The Publisher. 
