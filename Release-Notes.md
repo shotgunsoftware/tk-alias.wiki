@@ -22,6 +22,7 @@ With this major release we have added a new communication framework to improve t
 * Improve Publish Hooks to support when publishing to a permission restricted directory
 * Remove "Import into a New Scene" action in tk-multi-loader2
 * Linked Task to Notes when publishing annotations and variants from Alias
+* Improved popup notification when loading in files from the Loader
 
 **Fixed Bugs:**
 
@@ -35,8 +36,6 @@ With this major release we have added a new communication framework to improve t
 * Redraw Alias viewport when a "Scene Breakdown Update Selected" completes to show the changes
 
 
-
-Avoid multiple popups for notification in loader2 [SHOT-2959]
 # v1.0.1
 First release of Alias engine.
 
