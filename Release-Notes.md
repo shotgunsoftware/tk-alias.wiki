@@ -3,6 +3,32 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.0.3
+
+**Fixed Bugs**
+
+- Context lost after loading a file in a newly created file.
+
+- Fix the way we get the translator path for backward compatibility.
+
+- Alias doesn't show thumbnails and won't open in create.
+
+- Add start_version_control publish plugin to Alias engine.
+
+**Improvements**
+
+- Remove old translation plugins.
+
+- Make translation plugin just one.
+
+- Do not use the alias_translator_dir setting anymore.
+
+- Get command line for translations into a single plugin to be used in standalone publish 2 plugin.
+
+- Clean Loader hook for Alias.
+
+- Clean Hook and be sure the basic actions are added in Shotgun Panel (Set Task in Progress, Assign myself to Task).
+
 # v2.0.2
 
 **Improvements:**
