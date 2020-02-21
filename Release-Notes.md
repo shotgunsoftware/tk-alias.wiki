@@ -3,6 +3,36 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.0.5
+
+Official Support for Alias 2020.3
+
+**Import Notes:**
+
+- Adding LMV will require a new framework tk-framework-lmv.
+- Creating a 3D Version from VRED will now use the `sg_uploaded_movie` field. If you are using the legacy 3D viewer you will need to modify the field name to continue using it.  
+- Upgrading to this engine version will require tk-core version of at least 19.3.
+
+**Improvements**
+
+- For OBJ, TSM, F3D, SF3D file formats, allow to Import Subdiv via the Loader. (available in Alias 2020.2 and newer)
+- Improve Alias auto-discovery logic and allowing for overrides of your Alias install path using the Software entities
+- Add Alias Publish hook that creates a Version that can be 3D or 2D with a boolean flag
+- When creating Variants as Notes on Publish, fill both the thumbnail and the attachment fields on the Note entity to improve viewability
+- Included a "Shotgun Legacy" plugin for Alias versions older than 2020.2
+- Create the Upstream and Downstream dependencies when publishing files from Alias
+- Adding "Translator Settings" in the "Publish Translation" when publishing from Alias allowing a studio to choose the default to include the user description on all Published translated files 
+
+**Fixed Bugs**
+
+- Do not loop through Alias Variants when opening the Publisher Dialog
+- Fixed crashing when opening on a new stage
+- Support publishing many variants
+- Publishing a lot of variants doesn't work in Alias?
+- Publishing variants would fails if no Version was selected by the user. If no Version is created, the Notes are only linked to the Published File. Otherwise, they are linked to both the Published File and the Version 
+- Thumbnail will now show the user selected screenshot instead of the whole viewport
+- Incorrect Shader when Publishing thumbnails for Alias Variants
+
 # v2.0.4
 
 **Fixed Bugs**
