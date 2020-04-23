@@ -8,6 +8,7 @@ questions about a particular release, don't hesitate to contact our support team
 **Important Notes:**
 
 Official Support for Alias 2021 and Python 3
+We have introduced a dependency on tk-framework-aliastranslations
 
 **Improvements:**
 - [SHOT-3224] & [SHOT-3227] - Integrate Alias 2020.2 "Import as Reference" functionality to Alias Loader
