@@ -6,6 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v2.0.6
 
 **Important Notes:**
+
 Official Support for Alias 2021 and Python 3
 
 **Improvements:**
