@@ -3,6 +3,22 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.0.6
+
+**Important Notes:**
+Official Support for Alias 2021 and Python 3
+
+**Improvements:**
+- [SHOT-3224] & [SHOT-3227] - Integrate Alias 2020.2 "Import as Reference" functionality to Alias Loader
+- [SHOT-3306] - Use the new tk-framework-aliastranslations when publishing an Alias translation
+- [SHOT-3315] - Add a validate() method to the publish_variants.py plugin
+- [SHOT-2419] - Launch tk-multi-workfiles2 on startup in Alias & VRED
+- [SHOT-3297] - Launch Shotgun Panel on Startup of Alias and VRED in Basic Config
+
+**Fixed Bugs:**
+- [SHOT-3251] - Context lost after loading a snapshot in Alias
+
+
 # v2.0.5
 
 Official Support for Alias 2020.3
