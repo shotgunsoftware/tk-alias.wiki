@@ -26,7 +26,7 @@ If you have run the "Advanced Project Setup" or have a default2 config setup wit
 Publish to Shotgun creates a Published File in Shotgun with a reference to this file current path on disc. 
 
 ## Publish Translations to Shotgun 
- Publish Translations to Shotgun by selecting a translation format you would also like to create a Published File for. These translated files will be linked in Shotgun with the original Alias file.
+ Publish Translations to Shotgun by selecting a translation format you would also like to create a Published File for. These translated files will be linked in Shotgun with the original Alias file. The translation will use the current Alias settings for that format.
 
 ![Alias - Advanced Publish Options](https://user-images.githubusercontent.com/17154745/80640103-f6173200-8a30-11ea-8a57-8cef693ca305.jpg)
 
