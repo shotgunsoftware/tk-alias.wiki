@@ -38,7 +38,7 @@ Snapshot: Opens the Snapshot dialog to create a quick backup of the current scen
 
 
 ### Publish
-Publish: Opens the Publish dialog for publishing the file to Shotgun, which can then be used by artists downstream. For more information, see The Publisher. 
+Publish: Opens the Publish dialog for publishing the file to Shotgun, which can then be used by artists downstream. For more information, see [Publishing in Alias](https://github.com/shotgunsoftware/tk-alias/wiki/Publishing). 
 ![](https://help.autodesk.com/cloudhelp/2020/ENU/Alias-Shotgun/images/ShotgunPublish.png)
 
 
