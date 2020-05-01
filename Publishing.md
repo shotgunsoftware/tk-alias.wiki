@@ -13,6 +13,7 @@ When you want to Publish a file in Alias, select the "Shotgun" menu, "Publish". 
 
 ![Alias - Basic Publish Plugins](https://user-images.githubusercontent.com/17154745/80637706-70de4e00-8a2d-11ea-9a2a-79da825864ee.jpg)
 
+
 # Advanced Config
 
 If you have run the "Advanced Project Setup" or have a default2 config setup with "Pipeline Configurations", you will have more Publish options. 
@@ -22,8 +23,10 @@ If you have run the "Advanced Project Setup" or have a default2 config setup wit
 
 ![Alias - Advanced Publish Options](https://user-images.githubusercontent.com/17154745/80640103-f6173200-8a30-11ea-8a57-8cef693ca305.jpg)
 
-# Publishing Locator Annotations
-WIP
+## Publishing Locator Annotations
+If you use Alias' Locator Annotation tool to create text notes on curves or surfaces, you can use the Shotgun publish plugin **"Publish Annotations to Shotgun"**. Selecting this option will Publish your Alias file along with each Annotation added to Shotgun as a Note, and linked directly to the Published File. This makes it extremely easy to get all of your notes out of Alias and provide a to do list for the modeller to address.
+![image](https://user-images.githubusercontent.com/17154745/80832592-ef1c2b00-8bba-11ea-87a0-5649ba9187af.png)
 
-# Publishing Variant Captures / Bookmarks
-WIP
+## Publishing Variant Captures / Bookmarks
+If you use Alias's Paint Tools to markup or annotate over your model, you can use the Shotgun publish plugin **"Publish Variants to Shotgun"**. Selecting this option will Publish your Alias file along with each Variant capture (also known as bookmark) and will publish the image to Shotgun as a Note. This makes it extremely easy to review models inside of Alias and capture all of your notes as individual items for the modelling team to address. 
+![image](https://user-images.githubusercontent.com/17154745/80833282-37881880-8bbc-11ea-90ef-06d366c5a7c0.png)
