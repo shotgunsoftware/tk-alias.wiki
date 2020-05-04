@@ -18,6 +18,8 @@ Publish to Shotgun creates a Published File in Shotgun with a reference to this 
 ![Alias - Basic Publish Plugins](https://user-images.githubusercontent.com/17154745/80637706-70de4e00-8a2d-11ea-9a2a-79da825864ee.jpg)
 
 
+
+
 # Advanced Config
 
 If you have run the "Advanced Project Setup" or have a default2 config setup with "Pipeline Configurations", you will have more Publish options. 
