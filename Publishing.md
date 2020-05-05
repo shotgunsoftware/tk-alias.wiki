@@ -39,7 +39,7 @@ Result in Shotgun:
 ![image](https://user-images.githubusercontent.com/17154745/80835292-7324e180-8bc0-11ea-8df3-dfb804b34e5b.png)
 
 ## Publishing Variant Captures / Bookmarks
-If you use Alias' Paint Tools to markup or annotate over your model, you can use the Shotgun publish plugin **"Publish Variants to Shotgun"**. Selecting this option will Publish your Alias file along with each Variant capture (also known as bookmark) and will publish the image to Shotgun as a Note. This makes it extremely easy to review models inside of Alias and capture all of your notes as individual items for the modelling team to address. 
+If you use Alias' Paint Tools to markup or annotate over your model, you can use the Shotgun publish plugin **"Publish Variants to Shotgun"**. Selecting this option will Publish your Alias file along with each Variant capture (also known as bookmarks) and will publish the image to Shotgun as a Note. This makes it extremely easy to review models inside of Alias and capture all of your notes as individual items for the modelling team to address. 
 ![image](https://user-images.githubusercontent.com/17154745/80833282-37881880-8bbc-11ea-90ef-06d366c5a7c0.png)
 Result in Shotgun:
 ![image](https://user-images.githubusercontent.com/17154745/80835031-f4c83f80-8bbf-11ea-97d0-5e482e3df952.png)
