@@ -43,7 +43,7 @@ Publish: Opens the Publish dialog for publishing the file to Shotgun, which ca
 
 
 ### Loader
-Load: Opens the Content Loader app, along with instructional slides explaining how it works.
+Load: Opens the Content Loader app, allowing you to load data into Alias. For more information see [Loading in Alias](https://github.com/shotgunsoftware/tk-alias/wiki/Loading)
 ![](https://help.autodesk.com/cloudhelp/2020/ENU/Alias-Shotgun/images/ShotgunLoader.png)
 
 ### Scene Breakdown
