@@ -1,0 +1,1 @@
+Add instructions here to ensure clients using CustomEntities can add the Alias "Import as Reference" functionality.
