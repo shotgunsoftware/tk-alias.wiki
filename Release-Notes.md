@@ -12,6 +12,7 @@ We have introduced a dependency on tk-framework-aliastranslations
 
 **Improvements:**
 - [SHOT-3224] & [SHOT-3227] - Integrate Alias 2020.2 "Import as Reference" functionality to Alias Loader
+    * _See [Configuration Updates](https://github.com/shotgunsoftware/tk-alias/wiki/Configuration-Updates#v206) to make this work for your configuration_
 - [SHOT-3306] - Use the new tk-framework-aliastranslations when publishing an Alias translation
 - [SHOT-3315] - Add a validate() method to the publish_variants.py plugin
 - [SHOT-2419] - Launch tk-multi-workfiles2 on startup in Alias & VRED
