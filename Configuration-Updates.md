@@ -1,6 +1,6 @@
 Sometimes we add new features to Toolkit Engines, Apps or Frameworks, that need some changes to your configuration before you can use them. If a release contains this kind of feature, this page will give you detailed directions so you can make it work.
 
-> Note: This will not apply to Basic Configs (Zero config) as they are always up to date. Also, if you use an Advanced config without "taking over" or customizing it, you can just generate a new advanced configuration and all of the functionality will be available. 
+> Note: This will not apply to Basic Configs (Zero config) as they are always up to date. Also, if you use an Advanced config without "taking over" or customizing it, you can just start a new advanced configuration and all of the functionality will be available. 
 
 
 # v2.0.6
