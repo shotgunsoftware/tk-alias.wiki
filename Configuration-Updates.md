@@ -1,15 +1,15 @@
 Sometimes we add new features to Toolkit Engines, Apps or Frameworks, that need some changes to your configuration before you can use them. If a release contains this kind of feature, this page will give you detailed directions so you can make it work.
 
-Note: This will not apply to Basic Configs (Zero config) as they are always up to date. Also, if you use an Advanced config without "taking over" or customizing it, you can just generate a new advanced configuration and all of the functionality will be available. 
+> Note: This will not apply to Basic Configs (Zero config) as they are always up to date. Also, if you use an Advanced config without "taking over" or customizing it, you can just generate a new advanced configuration and all of the functionality will be available. 
 
 
 # v2.0.6
 Integrate Alias 2020.2 "Import as Reference" functionality to Alias Loader
 
-* Add a template (+ template key) to store the reference files
+* Add a template (+ template key) to store the reference files (templates.yml)
     * https://github.com/shotgunsoftware/tk-config-default2/blob/d9f7f4b5c8aaf8fe5a6d202cc3955624bc7cbeaf/core/templates.yml#L645
     * https://github.com/shotgunsoftware/tk-config-default2/blob/d9f7f4b5c8aaf8fe5a6d202cc3955624bc7cbeaf/core/templates.yml#L143
-* Add this template to the tk-alias configuration
+* Add this template to the tk-alias configuration (tk-alias.yml settings)
    * https://github.com/shotgunsoftware/tk-config-default2/blob/d9f7f4b5c8aaf8fe5a6d202cc3955624bc7cbeaf/env/includes/settings/tk-alias.yml#L52
-* Modify the tk-multi-loader2 configuration to add the "import_as_reference" action
+* Modify the tk-multi-loader2 configuration to add the "import_as_reference" action (tk-multi-loader2.yml) settings
     * https://github.com/shotgunsoftware/tk-config-default2/blob/d9f7f4b5c8aaf8fe5a6d202cc3955624bc7cbeaf/env/includes/settings/tk-multi-loader2.yml#L320
