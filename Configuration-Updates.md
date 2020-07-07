@@ -9,8 +9,15 @@ Integrate Alias 2020.2 "Import as Reference" functionality to Alias Loader
 * Add a template (+ template key) to store the reference files (templates.yml)
    ![image](https://user-images.githubusercontent.com/17154745/86828265-f8b18b80-c060-11ea-9d61-1efa5fafe594.png)
     [templates.yml code reference](https://github.com/shotgunsoftware/tk-config-default2/blob/d9f7f4b5c8aaf8fe5a6d202cc3955624bc7cbeaf/core/templates.yml#L645)
-    * https://github.com/shotgunsoftware/tk-config-default2/blob/d9f7f4b5c8aaf8fe5a6d202cc3955624bc7cbeaf/core/templates.yml#L143
+
+![image](https://user-images.githubusercontent.com/17154745/86828393-31516500-c061-11ea-8402-947a49b4c39f.png)
+[templates.yml code reference](https://github.com/shotgunsoftware/tk-config-default2/blob/d9f7f4b5c8aaf8fe5a6d202cc3955624bc7cbeaf/core/templates.yml#L143)
+
 * Add this template to the tk-alias configuration (tk-alias.yml settings)
-   * https://github.com/shotgunsoftware/tk-config-default2/blob/d9f7f4b5c8aaf8fe5a6d202cc3955624bc7cbeaf/env/includes/settings/tk-alias.yml#L52
+![image](https://user-images.githubusercontent.com/17154745/86828513-57770500-c061-11ea-8dd3-4d82048f6c36.png)
+[tk-alias.yml settings code reference](https://github.com/shotgunsoftware/tk-config-default2/blob/d9f7f4b5c8aaf8fe5a6d202cc3955624bc7cbeaf/env/includes/settings/tk-alias.yml#L52)
+
+ 
 * Modify the tk-multi-loader2 configuration to add the "import_as_reference" action (tk-multi-loader2.yml) settings
-    * https://github.com/shotgunsoftware/tk-config-default2/blob/d9f7f4b5c8aaf8fe5a6d202cc3955624bc7cbeaf/env/includes/settings/tk-multi-loader2.yml#L320
+![image](https://user-images.githubusercontent.com/17154745/86828650-842b1c80-c061-11ea-9d32-3ddc47f96f39.png)
+[Loader 2 Settings Code Reference](https://github.com/shotgunsoftware/tk-config-default2/blob/d9f7f4b5c8aaf8fe5a6d202cc3955624bc7cbeaf/env/includes/settings/tk-multi-loader2.yml#L320)
