@@ -7,14 +7,13 @@ Sometimes we add new features to Toolkit Engines, Apps or Frameworks, that need 
 **Integrate Alias 2020.2 "Import as Reference" functionality to Alias Loader**
 
 1. Add a template (+ template key) to store the reference files (templates.yml)
-    * [Templates.yml Code Reference](https://github.com/shotgunsoftware/tk-config-default2/blob/d9f7f4b5c8aaf8fe5a6d202cc3955624bc7cbeaf/core/templates.yml#L645)
-
-     ![image](https://user-images.githubusercontent.com/17154745/86828265-f8b18b80-c060-11ea-9d61-1efa5fafe594.png)
-
-
     * [templates.yml code reference](https://github.com/shotgunsoftware/tk-config-default2/blob/d9f7f4b5c8aaf8fe5a6d202cc3955624bc7cbeaf/core/templates.yml#L143)
 
      ![image](https://user-images.githubusercontent.com/17154745/86828393-31516500-c061-11ea-8402-947a49b4c39f.png)
+
+    * [Templates.yml Code Reference](https://github.com/shotgunsoftware/tk-config-default2/blob/d9f7f4b5c8aaf8fe5a6d202cc3955624bc7cbeaf/core/templates.yml#L645)
+
+     ![image](https://user-images.githubusercontent.com/17154745/86828265-f8b18b80-c060-11ea-9d61-1efa5fafe594.png)
 
 
 2. Add this template to the tk-alias configuration (tk-alias.yml settings)
