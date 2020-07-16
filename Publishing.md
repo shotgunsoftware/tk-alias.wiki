@@ -43,3 +43,7 @@ If you use Alias' Paint Tools to markup or annotate over your model, you can use
 ![image](https://user-images.githubusercontent.com/17154745/80833282-37881880-8bbc-11ea-90ef-06d366c5a7c0.png)
 Result in Shotgun:
 ![image](https://user-images.githubusercontent.com/17154745/80835031-f4c83f80-8bbf-11ea-97d0-5e482e3df952.png)
+
+***
+
+_If you do not see either the Annotations or Variants Publish Plugins, please verify your configuration [here](https://github.com/shotgunsoftware/tk-alias/wiki/Configuration-Updates#add-variants-and--or-annotations-publish-plugins)_
