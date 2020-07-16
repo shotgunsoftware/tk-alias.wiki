@@ -28,7 +28,7 @@ Sometimes we add new features to Toolkit Engines, Apps or Frameworks, that need 
 
 ***
 
-**Add Variants and / or Annotations Publish Plugins**
+## **Add Variants and / or Annotations Publish Plugins**
 
 1. Declare the Publish Plugins in your tk-multi-publish2.yml file in your configuration
     * [tk-multi-publish2 settings code reference](https://github.com/shotgunsoftware/tk-config-default2/blob/a8a1320cc66fb48c0f5c326753bf4d53e1281b01/env/includes/settings/tk-multi-publish2.yml#L526-L531)
