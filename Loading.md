@@ -12,6 +12,11 @@ As of [tk-alias v2.0.6](https://github.com/shotgunsoftware/tk-alias/releases/tag
 
 ![image](https://user-images.githubusercontent.com/17154745/81005214-95ff0200-8e1b-11ea-8b46-98577b38a875.png)
 
+# Import Subdiv
+As of [tk-alias v2.0.5](https://github.com/shotgunsoftware/tk-alias/releases/tag/v2.0.5) and will Alias 2020.2 or newer, Shotgun will now give support for Import Subdiv's for the following supported file formats:  OBJ, TSM, F3D, SF3D
+
+![image](https://user-images.githubusercontent.com/17154745/92275412-0fd3f480-eebd-11ea-8174-108b8cee1278.png)
+
 
 # Creating Canvases
 If you choose an image Published File and select "Import into Scene", Shotgun and Alias will automatically create the image on a Canvas for you. This works for most standard images that Alias supports (ex. JPEG, PSD, PNG). This allows an Alias users to quickly use the latest 2D Design in their Alias session. 
