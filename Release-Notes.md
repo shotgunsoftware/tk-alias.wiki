@@ -24,7 +24,7 @@ This engine version requires [tk-framework-aliastranslations v0.1.1](https://git
 
 **Important Notes:**
 
-Official Support for Alias 2021 and Python 3
+Official Support for Alias 2021 and Python 3<br>
 We have introduced a dependency on tk-framework-aliastranslations
 
 **Improvements:**
