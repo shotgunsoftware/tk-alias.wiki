@@ -6,6 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v2.0.7
 
 Refactor of Alias engine to improve underlying architecture
+This engine version requires [tk-framework-aliastranslations v0.1.1](https://github.com/shotgunsoftware/tk-framework-aliastranslations/releases/tag/v0.1.1)
 
 **Improvements**
 - [SHOT-3344] - Add "Maximum Version" dialog to show when using the Shotgun engine in an untested Alias version
