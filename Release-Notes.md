@@ -3,6 +3,22 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.0.7
+
+Refactor of Alias engine to improve underlying architecture
+
+**Improvements**
+- [SHOT-3344] - Add "Maximum Version" dialog to show when using the Shotgun engine in an untested Alias version
+- [SHOT-3464] - Action to import an image into Alias has been renamed from "Import into Scene" to "Create Canvas"
+- [SHOT-3431] - Update Shotgun Panel actions to have the same than the Loader's
+- [SHOT-3430] - Removed the redundant Loader pop-up when loading files
+- [SHOT-3438] - Prompt the user before clearing their stage
+- [SHOT-3449] - Improve Snapshot Loading to better handle stages in Alias
+
+**Fixed Bugs**
+- [SHOT-3467], [SHOT-3468] - Publishing Variants & Annotations fails in Basic Config if no task was selected
+- [SHOT-3494],[SHOT-3498] - Fixed a bug where Alias did not open when the `plugins.lst` file was in a read only directory
+
 # v2.0.6
 
 **Important Notes:**
