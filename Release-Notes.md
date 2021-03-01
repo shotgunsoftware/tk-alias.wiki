@@ -3,6 +3,23 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.0.9
+
+Improved the performance for 3D Version creation on Publish. Fixed some important bugs to support and stabilize Shotgun in all Alias versions.
+
+**Improvements**
+[SHOT-3700] - Remove File Format in Version Name to reduce confusion
+[SHOT-3628] - Add config settings to always use LMV Translator shipped with tk-framework-lmv
+
+**Fixed Bugs**
+[SHOT-3619] - You can now "Assign to Yourself" a task in the Shotgun Panel
+[SHOT-3630] - Fixed an issue where the Scene Breakdown removed a references if you updated the reference without saving
+[SHOT-3637] - Fixed a bug where the Shotgun integration did not load unless Alias 2021 was installed
+[SHOT-3678] - Fixed a bug where Alias would crash while switching from one stage to another
+[SHOT-3698] - Fixed a bug where Alias Surface 2020.3 crashed when opening a file using Shotgun
+
+
+
 # v2.0.8
 
 Significant performance enhancement and multiple project workflow improvements.
