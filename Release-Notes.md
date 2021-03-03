@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.0.10
+
+**Fixed Bugs**
+* [SHOT-3711] - Fixed an issue in which Alias AutoStudio 2021.2.1 was not launching with tk-alias v2.0.9
+
 # v2.0.9
 
 Improved the performance for 3D Version creation on Publish. Fixed some important bugs to support and stabilize Shotgun in all Alias versions.
