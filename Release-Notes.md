@@ -5,7 +5,7 @@ questions about a particular release, don't hesitate to contact our support team
 
 # v2.0.11
 
-Alias 2022 support for tk-vred engine
+Alias 2022 support for tk-alias engine
 
 # v2.0.10
 
