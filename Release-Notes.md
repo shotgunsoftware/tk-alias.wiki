@@ -7,7 +7,7 @@ questions about a particular release, don't hesitate to contact our support team
 
 **Fixed Bugs**
 * [SHOT-3770] - Fixed issues related to the rebranding of Shotgun to ShotGrid.
-* [SHOT-3597] - Fixed a crashes on startup with Alias Concept 2020.2.1.
+* [SHOT-3597] - Fixed a crash on startup with Alias Concept 2020.2.1.
 
 # v2.1.0
 
