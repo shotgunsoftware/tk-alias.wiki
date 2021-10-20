@@ -5,6 +5,8 @@ questions about a particular release, don't hesitate to contact our support team
 
 # v2.1.1
 
+**This version of tk-alias is required if running Alias 2022.2 or newer versions.**
+
 **Fixed Bugs**
 * [SHOT-3770] - Fixed issues related to the rebranding of Shotgun to ShotGrid.
 * [SHOT-3597] - Fixed a crash on startup with Alias Concept 2020.2.1.
