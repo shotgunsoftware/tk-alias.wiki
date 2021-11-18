@@ -24,6 +24,10 @@ If the Project you are importing from has multiple pipeline configurations, Shot
 * If the project has multiple configs, but one is called "Primary", this config will be used to determine the reference template
 * If any other scenario, we're assuming that we can't retrieve which configuration to use and no `reference_template` could be found. The file to be referenced will be translated in place
 
+**If you get an error creating a reference from a Linked Project, these are the fallback rules:**
+1. If one and only one pipeline configuration is restricted to the project, use it
+1. If one pipeline configuration is named **Primary** and linked to the project, use it
+1. Generate an error message for any other cases
 
 
 # Import Subdiv
