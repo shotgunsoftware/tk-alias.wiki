@@ -24,13 +24,14 @@ If the Project you are importing from has multiple pipeline configurations, Shot
 * If the project has multiple configs, but one is called "Primary", this config will be used to determine the reference template
 * If any other scenario, we're assuming that we can't retrieve which configuration to use and no `reference_template` could be found. The file to be referenced will be translated in place
 
-**If you get an error creating a reference from a Linked Project**
+### * If you get an error creating a reference from a Linked Project
 
 These are the fallback rules to resolve the Project / Pipeline Configuration that a PublishedFile comes _from_:
-1. If one and only one pipeline configuration is restricted to the project, use it
-1. If one pipeline configuration is named **Primary** and linked to the project, use it
+1. If one and only one Pipeline Configuration is restricted to the Project, use it
+1. If one Pipeline Configuration is named **Primary** and linked to the Project, use it
 1. Generate an error message for any other cases
 
+To correct this, please ensure you have a Pipeline Configuration named **Primary** assigned to the Project.
 
 # Import Subdiv
 As of [tk-alias v2.0.5](https://github.com/shotgunsoftware/tk-alias/releases/tag/v2.0.5) and with Alias 2020.2 or newer, Shotgun will now provide support for Import Subdiv's for the following Alias supported file formats:  OBJ, TSM, F3D, SF3D
