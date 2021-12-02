@@ -5,7 +5,10 @@ questions about a particular release, don't hesitate to contact our support team
 
 # v2.1.2
 
-Replacing shotgunsoftware urls with Autodesk Knowledge Network and ShotGrid Developer Documentation pages.
+**Improvements**
+* Improved Alias Engine Python classes and functions
+* Added local documentation (disk-based) for the Python API 
+* Replacing shotgunsoftware urls with Autodesk Knowledge Network and ShotGrid Developer Documentation pages.
 
 # v2.1.1
 
