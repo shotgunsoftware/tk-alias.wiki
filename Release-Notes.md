@@ -3,6 +3,18 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.1.3
+
+**Improvements**
+* Improved Alias Python API classes and functions
+* New workflow when a Library Project Pipeline Configuration can not be resolved
+* Enhanced Stage support in the Engine
+* Better Alias callback execution
+* Ability to better handle Reference Files on Publish
+* Assign Loader media to selected Construction Plane
+* Added the ability to choose either a 2D or 3D Version for the Upload Version for Review Publish Plugin
+* Improved the workflow when a file is saved outside of a valid template and then a Publish is performed
+
 # v2.1.2
 
 **Improvements**
