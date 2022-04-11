@@ -8,9 +8,9 @@ https://community.shotgridsoftware.com/t/a-new-version-of-shotgrid-desktop-has-b
 
 ***
 
-## Older Version Notes
+## Older Versions
 
-The Alias toolkit engine uses the Python interpreter shipped with Shotgun Desktop, or a locally installed interpreter.
+The Alias toolkit engine uses the Python interpreter shipped with Shotgun Desktop, or a _locally installed interpreter (see note.)_
 
 |tk-alias Engine Version | Shotgun Desktop Application Version | Shotgun Desktop Engine Version | Python Interpreter Version |
 | ---------------------- | ----------------------------------- | ------------------------------ | -------------------------- |
@@ -19,3 +19,8 @@ The Alias toolkit engine uses the Python interpreter shipped with Shotgun Deskto
 |  v2.1.5 or newer       |  v1.7.3 or newer                    |  v2.6.3 or newer               | v3.7.x                     |
 
 Tested locally installed Python Interpreters: v3.7.4
+
+***
+### Notes
+
+A locally installed interpreter may lead to unexpected behaviour. Please [contact support](https://knowledge.autodesk.com/contact-support) if you would like to use this in your studio environment.
