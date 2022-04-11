@@ -1,8 +1,21 @@
+# Important
+
+With the release of v2.1.5 of the Alias ShotGrid toolkit engine, we will stop supporting Python v2.7.x .
+
+Please download v1.7.3 (or newer) of ShotGrid Desktop to ensure Python 3 is used as the default:
+
+https://community.shotgridsoftware.com/t/a-new-version-of-shotgrid-desktop-has-been-released/13877/14
+
+***
+
+## Older Version Notes
+
 The Alias toolkit engine uses the Python interpreter shipped with Shotgun Desktop, or a locally installed interpreter.
 
 |tk-alias Engine Version | Shotgun Desktop Application Version | Shotgun Desktop Engine Version | Python Interpreter Version |
 | ---------------------- | ----------------------------------- | ------------------------------ | -------------------------- |
 |  v2.0.5 or older       |  v1.5.8 or older                    |  v2.4.14 or older              | v2.7.x                     |
-|  v2.0.6 or newer       |  v1.6.0 or newer                    |  v2.5.0 or newer               | v2.7.x & v3.7.x            |
+|  v2.0.6 to v2.1.4      |  v1.6.0 to v1.7.2                   |  v2.5.0 to v2.6.2              | v2.7.x & v3.7.x            |
+|  v2.1.5 or newer       |  v1.7.3 or newer                    |  v2.6.3 or newer               | v3.7.x                     |
 
-Tested locally installed Python Interpreters: v2.7.x or v3.7.4
+Tested locally installed Python Interpreters: v3.7.4
