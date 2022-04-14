@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.1.5
+
+**Important**
+
+* No longer including Python 2.x libraries - see [Python Version Support](https://github.com/shotgunsoftware/tk-alias/wiki/Python-Version-Support)
+
+**Improvements**
+* Improved Alias Python API classes and functions
+* Enabled support for batch-mode processing
+
 # v2.1.4
 
 * Updated brand icons.
