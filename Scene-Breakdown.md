@@ -1,4 +1,4 @@
-_NOTE: This document will cover the specifics to Alias. For all core Scene Breakdown related content, see the [official docs](https://support.shotgunsoftware.com/hc/en-us/articles/219032988-Scene-Breakdown)._
+_NOTE: This document will cover the specifics to Alias. For all core Scene Breakdown related content, see the [official docs](https://github.com/shotgunsoftware/tk-multi-breakdown2/wiki/Documentation)._
 
 # Alias Scene Breakdown
 If you are using Shotgun for managing your Published Files, use the Scene Breakdown app to keep your references up to date. All standard reference  while you can continue to use the Alias Reference Manager for any other management of your references 
