@@ -3,6 +3,30 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.2.0
+**2023-03-03**
+
+Added support for both Python v3.7.x and v3.9.x to be able to run with SG Desktop v1.8.0
+
+**Enhancements**
+* Publish Plugin - Add ability to generate a .vpb file after Alias wire publish finishes 
+
+**Fixes**
+* Fix listening for Alias events
+* Fix data validation performance
+* Specify all dependencies for data validation rule 
+* Fix saving the context for Alias stage
+* BG Publish - CATPart file is not exported properly
+
+**Sub-versioning information**
+* Alias ShotGrid Plugin v3.0.0
+* Alias Python API v3.4.0
+
+**Dependency information**
+* The minimum required version for `tk-framework-aliastranslations` is now `v0.2.3`
+
+**Full Changelog**: https://github.com/shotgunsoftware/tk-alias/compare/v2.1.9...v2.2.0
+
 # v2.1.9
 **2022-Oct-26**
 
