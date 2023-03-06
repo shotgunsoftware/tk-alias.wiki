@@ -4,7 +4,7 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v2.2.0
-**2023-03-03**
+**2023-Mar-06**
 
 Added support for both Python v3.7.x and v3.9.x to be able to run with SG Desktop v1.8.0
 
