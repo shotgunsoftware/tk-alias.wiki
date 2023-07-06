@@ -3,6 +3,21 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v3.0.0
+**2023-Jul-06**
+
+## What's Changed
+* Alias 2024 support with re-factored Engine
+* Cannot publish from Alias with Basic Config
+* BG Publish - CATPart file is exported with warning
+* Alias Viewport not refreshed after running some fixes
+
+**Dependency information**
+* [tk-framework-alias](https://github.com/shotgunsoftware/tk-framework-alias) is now required to run `tk-alias` SG Engine
+
+
+**Full Changelog**: https://github.com/shotgunsoftware/tk-alias/compare/v2.2.1...v3.0.0
+
 # v2.2.1
 **2023-May-05**
 
