@@ -3,6 +3,17 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v3.0.1
+**2023-Jul-24**
+
+## What's Changed
+* Fix publish error message
+
+**Dependency information**
+* Minimum required tk-framework-alias version is now [v1.0.1](https://github.com/shotgunsoftware/tk-framework-alias)
+
+**Full Changelog**: https://github.com/shotgunsoftware/tk-alias/compare/v3.0.0...v3.0.1
+
 # v3.0.0
 **2023-Jul-06**
 
