@@ -4,7 +4,7 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v3.0.2
-**2023-Jul-24**
+**2023-Oct-27**
 
 * Update minimum supported version to 2022.
 
