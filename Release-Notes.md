@@ -3,6 +3,22 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v3.0.3
+**2024-Mar-08**
+
+* LMV translation updates and improve thumbnails (https://github.com/shotgunsoftware/tk-alias/pull/167)
+* Fix Alias startup failure on reading file. (https://github.com/shotgunsoftware/tk-alias/pull/172) 
+* Add tk-framework-lmv requirement (https://github.com/shotgunsoftware/tk-alias/pull/178)
+* Add action to SG panel to import a note attachment (https://github.com/shotgunsoftware/tk-alias/pull/176)
+* Improve error logging from Alias Python API. (https://github.com/shotgunsoftware/tk-alias/pull/171)
+* Add Upload 3D Version note references are not included (https://github.com/shotgunsoftware/tk-alias/pull/175)
+* Add extra validation for translator path and log messaging. (https://github.com/shotgunsoftware/tk-alias/pull/177)
+* Add hook to customize ShotGrid menu. (https://github.com/shotgunsoftware/tk-alias/pull/174) 
+* Open published file using SG Toolkit Action (https://github.com/shotgunsoftware/tk-alias/pull/179)
+* Include Version thumbnail in LMV package for ShotGrid (https://github.com/shotgunsoftware/tk-alias/pull/181)
+* Fix multiple ShotGrid menus showing in Alias after restart (https://github.com/shotgunsoftware/tk-alias/pull/180)
+* Update tk-framework-alias min version (https://github.com/shotgunsoftware/tk-alias/pull/182)
+
 # v3.0.2
 **2023-Oct-27**
 
