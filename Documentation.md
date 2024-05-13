@@ -28,7 +28,7 @@ tk_alias_engine = sgtk.platform.current_engine()
 alias_api = tk_alias_engine.alias_py
 ```
 
-_Note: These instructions assume tk-alias is running and accessible. If attempting to manually import the Alias Python API without tk-alias, the alias_api.pyd modules have moved to [tk-framework-alias](https://github.com/shotgunsoftware/tk-framework-alias/tree/develop/dist/Alias)_
+_Note: These instructions assume tk-alias is running and accessible. If attempting to manually import the Alias Python API without tk-alias, the alias_api.pyd modules have moved to [tk-framework-alias](https://github.com/shotgunsoftware/tk-framework-alias/tree/develop/dist/Alias)_. You will need to update your `PYTHONPATH` and system path to point to the new path to the `alias_api.pyd` module.
 
 
 ### Accessing AliasPy utility modules
