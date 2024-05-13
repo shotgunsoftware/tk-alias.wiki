@@ -7,7 +7,7 @@ It is lightweight and straight forward and adds a Flow Production Tracking menu 
 
 Starting in tk-alias v3.0.0, the Toolkit Framework for Alias [tk-framework-alias](https://github.com/shotgunsoftware/tk-framework-alias) is required. The framework now manages the Alias Plugin and Alias Python API module files for all the supported Alias versions. Starting in Toolkit configs [v1.6.0](https://github.com/shotgunsoftware/tk-config-default2/blob/e9d2c282d06b6d658a36b3b897fe4aec19e6bc44/env/includes/frameworks.yml#L28-L32), the tk-framework-alias is included.
 
-### 1. Importing the Alias Python API
+### Importing the Alias Python API
 
 In v2.x.x the Alias Python API can be accessed directly by importing the `alias_api` module:
 
@@ -26,7 +26,7 @@ tk_alias_engine = sgtk.platform.current_engine()
 alias_api = tk_alias_engine.alias_py
 ```
 
-### 2. Accessing AliasPy utility modules
+### Accessing AliasPy utility modules
 
 In v2.x.x the AliasPy utility modules can be accessed directly by importing from the `alias_py` module:
 
@@ -50,7 +50,7 @@ layer_module = alias_api.py_layer
 
 Note that the previous `alias_py` attributes are now accessed using `tk_alias_engine.alias_py.py_<attr_name>`
 
-### 3. Change to AlStatusCode enum class
+### Update to AlStatusCode enum class
 
 In v2.x.x the Alias Python API status code numerical values can be retrieved by:
 
