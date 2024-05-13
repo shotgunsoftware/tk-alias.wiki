@@ -1,5 +1,3 @@
-# Version Support
-
 The Alias toolkit engine uses the Python interpreter shipped with Flow Production Tracking Desktop, or a locally installed interpreter. A locally installed interpreter may lead to unexpected behaviour. Please [contact support](https://knowledge.autodesk.com/contact-support) if you would like to use this in your studio environment.
 
 | tk-alias Engine     | Shotgun Desktop Application | Shotgun Desktop Engine | Python Interpreter         | tk-framework-alias Framework 
