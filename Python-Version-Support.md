@@ -15,17 +15,15 @@ The Alias toolkit engine uses the Python interpreter shipped with Flow Productio
 
 **2024-Mar-08**
 
-Python 3.10.x is supported with tk-framework-alias v1.2.1 to be compatible with Flow Production Tracking Desktop v1.9.x
+* Python 3.10.x is supported with tk-framework-alias v1.2.1 to be compatible with Flow Production Tracking Desktop v1.9.x
 
 
 **2023-Mar-06**
 
-We now support both Python versions v3.7.x and v3.9.x to be compatible with SG Desktop v1.8.0
+* We now support both Python versions v3.7.x and v3.9.x to be compatible with SG Desktop v1.8.0
 
-***
+**Other Notes**
 
-With the release of v2.1.5 of the Alias ShotGrid toolkit engine, we will stop supporting Python v2.7.x .
+* With the release of v2.1.5 of the Alias ShotGrid toolkit engine, we will stop supporting Python v2.7.x .
 
-Please download v1.7.3 (or later) of ShotGrid Desktop to ensure Python 3.x is used as the default:
-
-https://community.shotgridsoftware.com/t/a-new-version-of-shotgrid-desktop-has-been-released/13877/14
+* Please download v1.7.3 (or later) of ShotGrid Desktop to ensure Python 3.x is used as the default:  https://community.shotgridsoftware.com/t/a-new-version-of-shotgrid-desktop-has-been-released/13877/14
