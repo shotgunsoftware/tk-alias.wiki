@@ -3,6 +3,71 @@ It is lightweight and straight forward and adds a Flow Production Tracking menu 
 
 # Developer Documentation
 
+## Porting to tk-alias v3.x.x from v2.x.x
+
+Starting in tk-alias v3.0.0, the Toolkit Framework for Alias [tk-framework-alias](https://github.com/shotgunsoftware/tk-framework-alias) is required. The framework now manages the Alias Plugin and Alias Python API module files for all the supported Alias versions. Starting in Toolkit configs [v1.6.0](https://github.com/shotgunsoftware/tk-config-default2/blob/e9d2c282d06b6d658a36b3b897fe4aec19e6bc44/env/includes/frameworks.yml#L28-L32), the tk-framework-alias is included.
+
+### Importing the Alias Python API
+
+In v2.x.x the Alias Python API can be accessed directly by importing the `alias_api` module:
+
+```
+import alias_api
+```
+
+In v3.x.x this is still possible, though it is strongly encouraged to instead access the Alias Python API through the tk-alias engine property [alias_py](https://github.com/shotgunsoftware/tk-alias/blob/d6a699a03dfe9f3bf9e9c9a5eff91240471a8822/engine.py#L174-L182):
+
+```
+# Get the Alias engine object
+import sgtk
+tk_alias_engine = sgtk.platform.current_engine()
+
+# Access the Alias Python API through the engine property `alias_py`
+alias_api = tk_alias_engine.alias_py
+```
+
+### Accessing AliasPy utility modules
+
+In v2.x.x the AliasPy utility modules can be accessed directly by importing from the `alias_py` module:
+
+```
+import alias_py.utils
+import alias_py.dag_node
+import alias_py.layer
+```
+
+In v3.x.x this is no longer possible. The AliasPy utility modules must be accessed through the Alias engine property `alias_py`:
+```
+import sgtk
+tk_alias_engine = sgtk.platform.current_engine()
+
+alias_api = tk_alias_engine.alias_py
+
+utils_module = alias_api.py_utils
+dag_node_module = alias_api.py_dag_node
+layer_module = alias_api.py_layer
+```
+
+Note that the previous `alias_py` attributes are now accessed using `tk_alias_engine.alias_py.py_<attr_name>`
+
+### Update to AlStatusCode enum class
+
+In v2.x.x the Alias Python API status code numerical values can be retrieved by:
+
+```
+if int(alias_api.AlStatusCode.Success) == 0:
+    print("Success!")
+```
+
+In v3.x.x this code must be updated to use the `value` attribute to retrieve the numerical value:
+
+```
+if alias_api.AlStatusCode.Success.value == 0:
+    print("Success!")
+```
+
+And example can be found [here](https://github.com/shotgunsoftware/tk-alias/blame/d6a699a03dfe9f3bf9e9c9a5eff91240471a8822/python/tk_alias/alias_event_watcher.py#L249).
+
 # Working with tk-alias
 
 This FPTR integration supports the Alias application family (Concept, Surface, and AutoStudio).
