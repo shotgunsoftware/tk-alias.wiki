@@ -48,12 +48,11 @@ tk_alias_engine = sgtk.platform.current_engine()
 
 alias_api = tk_alias_engine.alias_py
 
+# Previous `alias_py` attributes arenow accessed using `engine.alias_py.py_<attr_name>`
 utils_module = alias_api.py_utils
 dag_node_module = alias_api.py_dag_node
 layer_module = alias_api.py_layer
 ```
-
-Note that the previous `alias_py` attributes are now accessed using `tk_alias_engine.alias_py.py_<attr_name>`
 
 
 ### Update to AlStatusCode enum class
