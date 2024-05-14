@@ -28,7 +28,7 @@ tk_alias_engine = sgtk.platform.current_engine()
 alias_api = tk_alias_engine.alias_py
 ```
 
-_Note: These instructions assume tk-alias is running and accessible. If attempting to manually import the Alias Python API without tk-alias, the alias_api.pyd modules have moved to [tk-framework-alias](https://github.com/shotgunsoftware/tk-framework-alias/tree/develop/dist/Alias)_. You will need to update your `PYTHONPATH` and system path to point to the new path to the `alias_api.pyd` module.
+_Note: These instructions assume Alias has been launched from Flow Production Tracking Desktop, which will load the Alias [plugin](https://github.com/shotgunsoftware/tk-framework-alias/tree/develop/dist/Alias) from tk-framework-alias, and tk-alias will then be bootstrapped by the framework. If attempting to bootstrap tk-alias in your custom workflows (without Flow Production Tracking Desktop), refer to how the framework bootstraps the engine [here](https://github.com/shotgunsoftware/tk-framework-alias/blob/develop/python/tk_framework_alias_utils/plugin_bootstrap.py). If attempting to import the Alias Python API module (alias_api.pyd or alias_api_om.pyd) directly, this is not encouraged, and the additional AliasPy modules will not be available. If it is necessary to import the Alias Python API directly, the modules have moved to [tk-framework-alias](https://github.com/shotgunsoftware/tk-framework-alias/tree/develop/dist/Alias)_. You will need to update your `PYTHONPATH` and system path to point to the module's new path.
 
 
 ### Accessing AliasPy utility modules
