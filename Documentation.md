@@ -69,10 +69,11 @@ In v3.x.x this code must be updated to use the `value` attribute to retrieve the
 ```
 if alias_api.AlStatusCode.Success.value == 0:
     print("Success!")
+
+# Or check the status by name now
+if alias_api.AlStatusCode.Success.name == "Success":
+    print("Success!")
 ```
-
-And example can be found [here](https://github.com/shotgunsoftware/tk-alias/blame/d6a699a03dfe9f3bf9e9c9a5eff91240471a8822/python/tk_alias/alias_event_watcher.py#L249).
-
 
 
 # Working with tk-alias
