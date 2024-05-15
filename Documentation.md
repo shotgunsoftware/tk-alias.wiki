@@ -99,6 +99,8 @@ import alias_api_om
 alias_api_om.initialize_universe()
 ```
 
+If successful, you should see a return of `0`
+
 **NOTE**: For Python > 3.7, before importing the api, you would need to add the path to the Alias DLL install:
 
 ```
