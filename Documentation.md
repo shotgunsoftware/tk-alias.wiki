@@ -8,7 +8,6 @@ It is lightweight and straight forward and adds a Flow Production Tracking menu 
 
 Starting in tk-alias v3.0.0, the Toolkit Framework for Alias [tk-framework-alias](https://github.com/shotgunsoftware/tk-framework-alias) is required. The framework now manages the Alias Plugin and Alias Python API module files for all the supported Alias versions. Starting in Toolkit configs [v1.6.0](https://github.com/shotgunsoftware/tk-config-default2/blob/e9d2c282d06b6d658a36b3b897fe4aec19e6bc44/env/includes/frameworks.yml#L28-L32), the tk-framework-alias is included.
 
-
 ### Importing the Alias Python API
 
 In v2.x.x the Alias Python API can be accessed directly by importing the `alias_api` module:
@@ -29,8 +28,104 @@ tk_alias_engine = sgtk.platform.current_engine()
 alias_api = tk_alias_engine.alias_py
 ```
 
-_Note: These instructions assume Alias has been launched from Flow Production Tracking Desktop, which will load the Alias [plugin](https://github.com/shotgunsoftware/tk-framework-alias/tree/develop/dist/Alias) from tk-framework-alias, and tk-alias will then be bootstrapped by the framework. If attempting to bootstrap tk-alias in your custom workflows (without Flow Production Tracking Desktop), refer to how the framework bootstraps the engine [here](https://github.com/shotgunsoftware/tk-framework-alias/blob/develop/python/tk_framework_alias_utils/plugin_bootstrap.py). If attempting to import the Alias Python API module (alias_api.pyd or alias_api_om.pyd) directly, this is not encouraged, and the additional AliasPy modules will not be available. If it is necessary to import the Alias Python API directly, the modules have moved to [tk-framework-alias](https://github.com/shotgunsoftware/tk-framework-alias/tree/develop/dist/Alias)_. You will need to update your `PYTHONPATH` and system path to point to the module's new path.
+_**Note**: To access the Alias Python API, the tk-alias engine must be bootstrapped and running. If attempting to bootstrap tk-alias in your custom workflows (without Flow Production Tracking Desktop), refer to how the framework bootstraps the engine [here](https://github.com/shotgunsoftware/tk-framework-alias/blob/develop/python/tk_framework_alias_utils/plugin_bootstrap.py)._
 
+_The tk-alias engine does not provide access to the Alias Python API when the engine is not running. Without the engine running, the additional AliasPy modules will not be available. If it is absolutely necessary to import the Alias Python API directly (without the engine running), you will need to point to the location of the modules [here](https://github.com/shotgunsoftware/tk-framework-alias/tree/develop/dist/Alias). Here are steps that may help you to import the Alias Python API module for OpenModel:_
+
+1. Open a Windows Command Prompt and start a Python interpreter. We will use Python 3.7 for this example:
+
+```
+C:\Program Files\Python37\python.exe
+```
+
+2. Ensure that the Alias DLL install path is in your system environment `PATH`. If you have multiple installs of Alias, the version of Alias you want to use must appear first (in this example, it would Alias 2025.0). You can check the `PATH` value by seeing the output of running the Windows `set` command.
+
+3. Add the path to the Alias Python API module for OpenModel (alias_api_om.pyd) to your `PYTHONPATH`. We will use the API for Alias 2025.0, and Python 3.7 since we are running a Python 3.7 interpeter:
+
+```
+import sys
+sys.path.append("C:\\Users\\my_username\\AppData\\Roaming\\Shotgun\\bundle_cache\\app_store\\tk-framework-alias\\v1.4.0\\dist\\Alias\\python3.7\\2025.0
+```
+
+Optionally, the path to the api could have also been set before starting the interpreter from the Windows Command Prompt:
+
+```
+set PYTHONPATH=C:\Users\my_username\AppData\Roaming\Shotgun\bundle_cache\app_store\tk-framework-alias\v1.4.0\dist\Alias\python3.7\2025.0
+```
+
+Also, if you do not want to hard code the path `C:\\Users\\my_username\\AppData\\Roaming\\Shotgun\\bundle_cache\\app_store\\tk-framework-alias\\v1.4.0\\dist\\Alias\\python3.7\\2025.0` to the `alias_api_om.pyd` file, and you have access to the Toolkit `sgtk` module and you have your Toolkit context, you can programatically find the path to the api using:
+
+```
+import sgtk
+import os
+import sys
+
+def set_framework_alias_path(context):
+    env = sgtk.platform.engine.get_environment_from_context(context.sgtk, context)
+
+    # Get the framework version from the tk-alias engine descriptor
+    desc = env.get_engine_descriptor('tk-alias')
+    framework_and_version = None
+    for framework in desc.get_required_frameworks():
+        if framework.get("name") == "tk-framework-alias":
+            name_parts = [framework["name"]]
+            if "version" in framework:
+                name_parts.append(framework["version"])
+            framework_and_version = "_".join(name_parts)
+            break
+
+    if framework_and_verison is None:
+        raise Exception("Failed to find location for tk-framework-alias")
+
+    framework_desc = env.get_framework_descriptor(framework_and_version)
+    framework_path = framework_desc.get_path()
+
+    # Note that we have hard coded the Alias version to 2025.0 here. You may want to change this.
+    api_path = os.path.join(
+        framework_path,
+        "dist",
+        "Alias",
+        f"python{sys.version_info.major}.{sys.version_info.minor}",
+        "2025.0",
+    )
+
+    sys.path.append(api_path)
+```
+
+4. Import the Alias Python API for OpenModel:
+
+```
+import alias_api_om
+alias_api_om.initialize_universe()
+```
+
+**NOTE**: For Python > 3.7, before importing the api, you would need to add the path to the Alias DLL install:
+
+```
+import os
+os.add_dll_directory("C:\\Program Files\\Autodesk\\AliasAutoStudio2025.0\\bin")
+
+import alias_api_om
+alias_api_om.initialize_universe()
+```
+
+**Troubleshooting**
+
+1. Alias Python API module not found:
+
+```
+ModuleNotFoundError: No module named 'alias_api_om'
+```
+
+This indicates that the alias_api_om.pyd file could not be found. Check that you have set your `PYTHONPATH` environment variable or `sys.path` to include the path to the alias_api_om.pyd file.
+
+2. Alias DLL import error:
+
+```
+ImportError: DLL load failed while importing alias_api_om: The specified module could not be found.
+```
+
+This indicates that the necessary Alias DLLs could not be found. Check that you have set your `PATH` environment variable (for Python <= 3.7) such that the correct Alias install path appears first, or this path was added using `os.add_dll_directory` (for Python > 3.7)
 
 ### Accessing AliasPy utility modules
 
