@@ -25,6 +25,7 @@ import sgtk
 tk_alias_engine = sgtk.platform.current_engine()
 
 # Access the Alias Python API through the engine property `alias_py`
+# NOTE: tk-alias engine must be started and initialized for alias_py property to be available
 alias_api = tk_alias_engine.alias_py
 ```
 
