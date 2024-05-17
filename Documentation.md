@@ -8,17 +8,23 @@ It is lightweight and straight forward and adds a Flow Production Tracking menu 
 
 Starting in tk-alias v3.0.0, the Toolkit Framework for Alias [tk-framework-alias](https://github.com/shotgunsoftware/tk-framework-alias) is required. The framework now manages the Alias Plugin and Alias Python API module files for all the supported Alias versions. Starting in Toolkit configs [v1.6.0](https://github.com/shotgunsoftware/tk-config-default2/blob/e9d2c282d06b6d658a36b3b897fe4aec19e6bc44/env/includes/frameworks.yml#L28-L32), the tk-framework-alias is included.
 
-### Importing the Alias Python API
+### Accessing the API with the Alias engine in v2.x.x
 
-In v2.x.x the Alias Python API can be accessed directly by importing the `alias_api` module:
+In tk-alias v2.x.x the Alias Python API can be accessed directly by importing the `alias_api` module:
 
 ```
 import alias_api
 ```
 
-### Accessing the API with the Alias engine
+### Accessing the API with the Alias engine in v3.x.x
 
-In v3.x.x this is still possible, though it is strongly encouraged to instead access the Alias Python API through the tk-alias engine property [alias_py](https://github.com/shotgunsoftware/tk-alias/blob/d6a699a03dfe9f3bf9e9c9a5eff91240471a8822/engine.py#L174-L182):
+In v3.x.x it is still possible to import the 'alias_api' module:
+```
+import alias_api
+```
+But this way may or may not be supported in the future.
+
+Instead, we strongly encouraged to access the Alias Python API through the tk-alias engine property [alias_py](https://github.com/shotgunsoftware/tk-alias/blob/d6a699a03dfe9f3bf9e9c9a5eff91240471a8822/engine.py#L174-L182):
 
 ```
 # Get the Alias engine object
