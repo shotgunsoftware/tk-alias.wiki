@@ -59,15 +59,19 @@ set PYTHONPATH=C:\Users\my_username\AppData\Roaming\Shotgun\bundle_cache\app_sto
 Also, if you do not want to hard code the path `C:\\Users\\my_username\\AppData\\Roaming\\Shotgun\\bundle_cache\\app_store\\tk-framework-alias\\v1.4.0\\dist\\Alias\\python3.7\\2025.0` to the `alias_api_om.pyd` file, and you have access to the Toolkit `sgtk` module and you have your Toolkit context, you can programatically find the path to the api using:
 
 ```
-import sgtk
-import os
-import sys
+def setup_alias_env(
+        ctx,
+        alias_version="2024.0",
+        alias_dll_directory="C:\\Program Files\\Autodesk\\AliasAutoStudio2024.0\\bin",
+):
+    import os
+    import sys
+    import sgtk
 
-def set_framework_alias_path(context):
-    env = sgtk.platform.engine.get_environment_from_context(context.sgtk, context)
+    env = sgtk.platform.engine.get_environment_from_context(ctx.sgtk, ctx)
+    desc = env.get_engine_descriptor('tk-alias')
 
     # Get the framework version from the tk-alias engine descriptor
-    desc = env.get_engine_descriptor('tk-alias')
     framework_and_version = None
     for framework in desc.get_required_frameworks():
         if framework.get("name") == "tk-framework-alias":
@@ -76,42 +80,38 @@ def set_framework_alias_path(context):
                 name_parts.append(framework["version"])
             framework_and_version = "_".join(name_parts)
             break
-
-    if framework_and_verison is None:
+    
+    if framework_and_version is None:
         raise Exception("Failed to find location for tk-framework-alias")
 
+    # Get the path to the framework
     framework_desc = env.get_framework_descriptor(framework_and_version)
     framework_path = framework_desc.get_path()
 
-    # Note that we have hard coded the Alias version to 2025.0 here. You may want to change this.
+    # Get the API path within the framework, for the Python and Alias version
     api_path = os.path.join(
         framework_path,
         "dist",
         "Alias",
         f"python{sys.version_info.major}.{sys.version_info.minor}",
-        "2025.0",
+        alias_version,
     )
+    if not os.path.exists(api_path):
+        raise Exception(f"Alias Python API module not found: {api_path}")
 
+    # Add the path to the api so that we can import the module
     sys.path.append(api_path)
-```
 
-4. Import the Alias Python API for OpenModel:
+    # For Python > 3.7, we need to add the Alias bin dir to the dll directories to find the correct Alias DLLs to load the api module
+    # For Python <= 3.7 the Alias bin dir should have been added to the system environment PATH before executing this script
+    if hasattr(os, "add_dll_directory"):
+        os.add_dll_directory(alias_dll_directory)
 
-```
-import alias_api_om
-alias_api_om.initialize_universe()
-```
-
-If successful, you should see a return of `0`
-
-**NOTE**: For Python > 3.7, before importing the api, you would need to add the path to the Alias DLL install:
-
-```
-import os
-os.add_dll_directory("C:\\Program Files\\Autodesk\\AliasAutoStudio2025.0\\bin")
-
-import alias_api_om
-alias_api_om.initialize_universe()
+    # Import the Alias Python API for OpenModel (e.g. without Alias session running)
+    import alias_api_om
+    status = alias_api_om.initialize_universe()
+    # If successful, you should see a return of `0`
+    print("Alias universe initialized", status)
 ```
 
 **Troubleshooting**
