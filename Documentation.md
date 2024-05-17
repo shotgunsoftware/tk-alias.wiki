@@ -158,7 +158,7 @@ This indicates that the necessary Alias DLLs could not be found. Check that you 
 
 ### Accessing AliasPy utility modules
 
-_**NOTE:  the AliasPy modules are only available when tk-alias engine has started and bene initialized.**_
+_NOTE:  the AliasPy modules are only available with the Alias Engine and when it has been started._
 
 In v2.x.x the AliasPy utility modules can be accessed directly by importing from the `alias_py` module:
 
