@@ -16,7 +16,7 @@ In v2.x.x the Alias Python API can be accessed directly by importing the `alias_
 import alias_api
 ```
 
-###Accessing the API with the Alias engine
+### Accessing the API with the Alias engine
 
 In v3.x.x this is still possible, though it is strongly encouraged to instead access the Alias Python API through the tk-alias engine property [alias_py](https://github.com/shotgunsoftware/tk-alias/blob/d6a699a03dfe9f3bf9e9c9a5eff91240471a8822/engine.py#L174-L182):
 
@@ -29,7 +29,7 @@ tk_alias_engine = sgtk.platform.current_engine()
 # NOTE: tk-alias engine must be started and initialized for alias_py property to be available
 alias_api = tk_alias_engine.alias_py
 ```
-###Accessing the API without the Alias engine
+### Accessing the API without the Alias engine
 
 _**Note**: To access the Alias Python API, the tk-alias engine must be bootstrapped and running. If attempting to bootstrap tk-alias in your custom workflows (without Flow Production Tracking Desktop), refer to how the framework bootstraps the engine [here](https://github.com/shotgunsoftware/tk-framework-alias/blob/develop/python/tk_framework_alias_utils/plugin_bootstrap.py)._
 
