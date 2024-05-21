@@ -24,7 +24,7 @@ import alias_api
 ```
 _**Note**: This requires the Alias Engine to be bootstrapped and started (e.g. launching Alias from Flow Production Track Desktop will do this). If you are manually bootstrapping the Alias Engine (without Flow Production Tracking Desktop), refer to how the framework bootstraps and starts the engine [here](https://github.com/shotgunsoftware/tk-framework-alias/blob/develop/python/tk_framework_alias_utils/plugin_bootstrap.py)._
 
-To maintain future compatibility, we strongly encouraged the proper way to access the Alias Python API through the tk-alias engine property [alias_py](https://github.com/shotgunsoftware/tk-alias/blob/d6a699a03dfe9f3bf9e9c9a5eff91240471a8822/engine.py#L174-L182):
+To maintain future compatibility, we strongly encouraged accessing the Alias Python API through the tk-alias engine property [alias_py](https://github.com/shotgunsoftware/tk-alias/blob/d6a699a03dfe9f3bf9e9c9a5eff91240471a8822/engine.py#L174-L182):
 
 ```
 import sgtk
@@ -49,9 +49,9 @@ The Alias Engine does not provide access to the Alias Python API when the engine
 
     _This is necessary to find the Alias DLL files that the Alias Python API requires._
 
-Starting in tk-alias v3.x.x, the Alias Python API files are no longer included in the engine itself, instead they are managed by tk-framework-alias, and can be found [here](https://github.com/shotgunsoftware/tk-framework-alias/tree/develop/dist/Alias).
+Starting in tk-alias v3.0.0, the Alias Python API files are no longer included in the engine itself, instead they are managed by tk-framework-alias, and can be found [here](https://github.com/shotgunsoftware/tk-framework-alias/tree/develop/dist/Alias).
 
-Here are steps that may help you to access the Alias Python API module for OpenModel (e.g. headless mode without an Alias session running):
+Here are steps to access the Alias Python API module for OpenModel (e.g. headless mode without an Alias session running):
 
 1. Open a Windows Command Prompt and ensure that the Alias DLL install path is in your system environment `PATH`. If you have multiple installs of Alias, the version of Alias you want to use must appear first (in this example, it would be Alias 2025.0). You can check the `PATH` value by seeing the output of running the Windows `set` command. You can prepend the Alias install path to your PATH with:
 
