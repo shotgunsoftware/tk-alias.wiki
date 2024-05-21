@@ -18,15 +18,13 @@ import alias_api
 
 ### Accessing the API with the Alias engine in v3.x.x
 
-_**Note**: This requires the Alias Engine to be bootstrapped and started (e.g. launching Alias from Flow Production Track Desktop will do this). If you are manually bootstrapping the Alias Engine (without Flow Production Tracking Desktop), refer to how the framework bootstraps and starts the engine [here](https://github.com/shotgunsoftware/tk-framework-alias/blob/develop/python/tk_framework_alias_utils/plugin_bootstrap.py)._
-
 In v3.x.x it is still possible to import the `alias_api` module:
 ```
 import alias_api
 ```
-But this import method will be deprecated in the future.
+_**Note**: This requires the Alias Engine to be bootstrapped and started (e.g. launching Alias from Flow Production Track Desktop will do this). If you are manually bootstrapping the Alias Engine (without Flow Production Tracking Desktop), refer to how the framework bootstraps and starts the engine [here](https://github.com/shotgunsoftware/tk-framework-alias/blob/develop/python/tk_framework_alias_utils/plugin_bootstrap.py)._
 
-Instead, we strongly encouraged the proper way to access the Alias Python API through the tk-alias engine property [alias_py](https://github.com/shotgunsoftware/tk-alias/blob/d6a699a03dfe9f3bf9e9c9a5eff91240471a8822/engine.py#L174-L182):
+To maintain future compatibility, we strongly encouraged the proper way to access the Alias Python API through the tk-alias engine property [alias_py](https://github.com/shotgunsoftware/tk-alias/blob/d6a699a03dfe9f3bf9e9c9a5eff91240471a8822/engine.py#L174-L182):
 
 ```
 import sgtk
@@ -41,7 +39,7 @@ alias_api = tk_alias_engine.alias_py
 
 ### Accessing the API without the Alias engine
 
-The Alias Engine does not provide access to the Alias Python API when the engine is not running. Without the engine running, the additional AliasPy modules are not available. If it is absolutely necessary to use the Alias Python API without the engine, and assuming sine the engine is not running, that you are running without an active Alias session (e.g. headless mode, called OpenModel), you will need to:
+The Alias Engine does not provide access to the Alias Python API when the engine is not running. Without the engine running, the additional AliasPy modules are not available. If it is absolutely necessary to use the Alias Python API without the tk-alias engine running, and without an active Alias session(e.g. headless mode, called OpenModel), you will need to:
 
 1. Add the alias_api_om.pyd file path to your `PYTHONPATH`
 
