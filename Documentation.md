@@ -62,14 +62,17 @@ set PATH=C:\Program Files\Autodesk\AliasAutoStudio2025.0\bin;%PATH%
 2. Start a Python interpreter. We will use Python 3.7 for this example:
 
 ```
-C:\Program Files\Python37\python.exe
+"C:\Program Files\Python37\python.exe"
 ```
+
+*NOTE:  you may need to change the above path to the python.exe you want to use.*
+
 
 3. Add the path to the Alias Python API module for OpenModel (alias_api_om.pyd) to your `PYTHONPATH`. We will use the API for Alias 2025.0, and Python 3.7 since we are running a Python 3.7 interpeter:
 
 ```
 import sys
-sys.path.append("C:\\Users\\my_username\\AppData\\Roaming\\Shotgun\\bundle_cache\\app_store\\tk-framework-alias\\v1.4.0\\dist\\Alias\\python3.7\\2025.0
+sys.path.append("C:\\Users\\my_username\\AppData\\Roaming\\Shotgun\\bundle_cache\\app_store\\tk-framework-alias\\v1.4.0\\dist\\Alias\\python3.7\\2025.0")
 ```
 
 Optionally, the path to the api could have also been set before starting the interpreter from the Windows Command Prompt:
