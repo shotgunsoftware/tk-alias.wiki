@@ -72,8 +72,11 @@ set PATH=C:\Program Files\Autodesk\AliasAutoStudio2025.0\bin;%PATH%
 
 ```
 import sys
-sys.path.append("C:\\Users\\my_username\\AppData\\Roaming\\Shotgun\\bundle_cache\\app_store\\tk-framework-alias\\v1.4.0\\dist\\Alias\\python3.7\\2025.0")
+sys.path.append("C:\\Users\\<insert_username>\\AppData\\Roaming\\Shotgun\\bundle_cache\\app_store\\tk-framework-alias\\v1.4.0\\dist\\Alias\\python3.7\\2025.0")
 ```
+
+*NOTE:  you will need to replace <insert_username> with your username, and make sure this is the correct path to the alias_api_om.pyd file.*
+
 
 Optionally, the path to the api could have also been set before starting the interpreter from the Windows Command Prompt:
 
