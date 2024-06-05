@@ -143,13 +143,29 @@ def setup_alias_env(
     # For Python <= 3.7 the Alias bin dir should have been added to the system environment PATH before executing this script
     if hasattr(os, "add_dll_directory"):
         os.add_dll_directory(alias_dll_directory)
-
-    # Import the Alias Python API for OpenModel (e.g. without Alias session running)
-    import alias_api_om
-    status = alias_api_om.initialize_universe()
-    # If successful, you should see a return of `0`
-    print("Alias universe initialized", status)
 ```
+
+4. Now you are ready to import the Alias Python API:
+
+From a command line, without Alias running, we are operating in OpenModel mode (e.g. no GUI), so we need to import the OpenModel API module:
+
+```
+import alias_api_om
+
+# Print help for the module
+help(alias_api_om)
+
+# Print the api module file location
+print(alias_api_om.__file__)
+
+# Execute a basic api command
+status = alias_api_om.initialize_universe()
+
+# If successful, you should see a return of `0`
+print("Alias universe initialized", status)
+```
+
+**_NOTE: when running with Alias, we are operating in OpenAlias (e.g. with a GUI), in this case we could import the API as `import alias_api`_**
 
 **Troubleshooting**
 
