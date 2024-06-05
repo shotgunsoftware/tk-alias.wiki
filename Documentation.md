@@ -128,7 +128,7 @@ def setup_alias_env(
         raise Exception(f"Alias Python API module not found: {api_path}")
 
     # Add the path to the api so that we can import the module
-    sys.path.append(api_path)
+    sys.path.insert(0, api_path)
 
     # For Python > 3.7, we need to add the Alias bin dir to the dll directories to find the correct Alias DLLs to load the api module
     # For Python <= 3.7 the Alias bin dir should have been added to the system environment PATH before executing this script
