@@ -72,7 +72,7 @@ set PATH=C:\Program Files\Autodesk\AliasAutoStudio2025.0\bin;%PATH%
 
 ```
 import sys
-sys.path.append("C:\\Users\\<insert_username>\\AppData\\Roaming\\Shotgun\\bundle_cache\\app_store\\tk-framework-alias\\v1.4.0\\dist\\Alias\\python3.7\\2025.0")
+sys.path.insert(0, "C:\\Users\\<insert_username>\\AppData\\Roaming\\Shotgun\\bundle_cache\\app_store\\tk-framework-alias\\v1.4.0\\dist\\Alias\\python3.7\\2025.0")
 ```
 
 *NOTE:  you will need to replace <insert_username> with your username, and make sure this is the correct path to the alias_api_om.pyd file.*
@@ -81,7 +81,7 @@ sys.path.append("C:\\Users\\<insert_username>\\AppData\\Roaming\\Shotgun\\bundle
 Optionally, the path to the api could have also been set before starting the interpreter from the Windows Command Prompt:
 
 ```
-set PYTHONPATH=C:\Users\my_username\AppData\Roaming\Shotgun\bundle_cache\app_store\tk-framework-alias\v1.4.0\dist\Alias\python3.7\2025.0
+set PYTHONPATH=C:\Users\my_username\AppData\Roaming\Shotgun\bundle_cache\app_store\tk-framework-alias\v1.4.0\dist\Alias\python3.7\2025.0;%PYTHONPATH%
 ```
 
 If you do not want to hard code the Alias Python API path `C:\\Users\\my_username\\AppData\\Roaming\\Shotgun\\bundle_cache\\app_store\\tk-framework-alias\\v1.4.0\\dist\\Alias\\python3.7\\2025.0`, and you have access to the Toolkit `sgtk` module and have your Toolkit context, you can programmatically find the path to the api with this function:
