@@ -59,13 +59,22 @@ Here are steps to access the Alias Python API module for OpenModel (e.g. headles
 set PATH=C:\Program Files\Autodesk\AliasAutoStudio2025.0\bin;%PATH%
 ```
 
+_**NOTE: This only works for Python <= 3.9. For Python 3.9 and newer, you will need to add the Alias DLL install path from the Python interpreter. Keep following for instructions for Python 3.9.**_
+
 2. Start a Python interpreter. We will use Python 3.7 for this example:
 
 ```
 "C:\Program Files\Python37\python.exe"
 ```
 
-*NOTE:  you may need to change the above path to the python.exe you want to use.*
+_**NOTE:  you may need to change the above path to the python.exe you want to use.**_
+
+_**NOTE:  For Python 3.9, now add the Alias DLL install path for python to find it:**_
+
+```
+import os
+os.add_dll_directory(alias_dll_directory)
+```
 
 
 3. Add the path to the Alias Python API module for OpenModel (alias_api_om.pyd) to your `PYTHONPATH`. We will use the API for Alias 2025.0, and Python 3.7 since we are running a Python 3.7 interpeter:
