@@ -39,7 +39,10 @@ Alias prior to 2024.0 did not use Qt. The Alias Engine (tk-alias) up until this 
 |  < 2025.1 |  6.2.10    |  PySide6 6.2.1        | FPTR Desktop PySide Version
 |    2025.1 |  6.5.5     |  PySide6 6.5.5        | FPTR Desktop PySide Version
 
-**Updates**
+
+Updates
+================
+
 
 **2024-Jul-12**
 
