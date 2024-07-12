@@ -32,12 +32,12 @@ Qt Versions
 
 Alias prior to 2024.0 did not use Qt. The Alias Engine (tk-alias) up until this point used the Qt (PySide) version shipped with FPTR Desktop. Once Alias 2024.0 introduced Qt, tk-framework-alias was created to support the FPTR integration in Alias. The framework runs in the same process as Alias, so it must match the Alias Qt version. The Alias Engine is started by the framework in a separate process than Alias, so it will continue to use the Qt (PySide) version shipped with FPTR Desktop.
 
-| Alias     | Alias Qt   | tk-framework-alias Qt | tk-alias Qt
-| --------- | ---------- | --------------------- | -------------------------- 
-|  < 2024.0 |  N/A       |  N/A                  | FPTR Desktop PySide Version                     
-|  2024.0   |  5.15.0    |  PySide2 5.15.0       | FPTR Desktop PySide Version
-|  2024.1   |  6.2.10    |  PySide6 6.2.1        | FPTR Desktop PySide Version
-|  2025.1   |  6.5.5     |  PySide6 6.5.5        | FPTR Desktop PySide Version
+| Alias        | Alias Qt   | tk-framework-alias Qt | tk-alias Qt
+| ---------    | ---------- | --------------------- | -------------------------- 
+|  <= 2023.1.1 |  N/A       |  N/A                  | FPTR Desktop PySide Version                     
+|  2024.0      |  5.15.0    |  PySide2 5.15.0       | FPTR Desktop PySide Version
+|  2024.1      |  6.2.10    |  PySide6 6.2.1        | FPTR Desktop PySide Version
+|  2025.1      |  6.5.5     |  PySide6 6.5.5        | FPTR Desktop PySide Version
 
 
 Updates
