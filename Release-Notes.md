@@ -6,10 +6,9 @@ questions about a particular release, don't hesitate to contact our support team
 # v4.0.0
 **2024-Sep-10**
 
-Performance update and support Python 3.11 and PySide6.
+* Performance update and support Python 3.11 and PySide6
 
-**Details:**
-
+**Details**
 * Improve Data validation performance
 * Add config setting for data validation max error display
 * AliasPy module updates
