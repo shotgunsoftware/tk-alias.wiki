@@ -64,10 +64,9 @@ Rebranding component for Flow Production Tracking
 # v3.0.1
 **2023-Jul-24**
 
-## What's Changed
 * Fix publish error message
 
-**Dependency information**
+**Details:**
 * Minimum required tk-framework-alias version is now [v1.0.1](https://github.com/shotgunsoftware/tk-framework-alias)
 
 **Full Changelog**: https://github.com/shotgunsoftware/tk-alias/compare/v3.0.0...v3.0.1
@@ -75,13 +74,13 @@ Rebranding component for Flow Production Tracking
 # v3.0.0
 **2023-Jul-06**
 
-## What's Changed
+* Refactor engine to support Alias 2024
+
+**Details:**
 * Alias 2024 support with re-factored Engine
 * Cannot publish from Alias with Basic Config
 * BG Publish - CATPart file is exported with warning
 * Alias Viewport not refreshed after running some fixes
-
-**Dependency information**
 * [tk-framework-alias](https://github.com/shotgunsoftware/tk-framework-alias) is now required to run `tk-alias` SG Engine
 
 
