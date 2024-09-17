@@ -37,7 +37,8 @@ Alias prior to 2024.0 did not use Qt. The Alias Engine (tk-alias) up until this 
 | ---------    | ---------- | --------------------- | -------------------------- 
 |  <= 2024     |  N/A       |  N/A                  | FPTR Desktop PySide Version                     
 |  2024.0      |  5.15.0    |  PySide2 5.15.0       | FPTR Desktop PySide Version
-|  2024.1      |  6.2.10    |  PySide6 6.2.1        | FPTR Desktop PySide Version
+|  2024.1      |  5.15.0    |  PySide2 5.15.0       | FPTR Desktop PySide Version
+|  2025.0      |  6.2.10    |  PySide6 6.2.1        | FPTR Desktop PySide Version
 
 
 Updates
