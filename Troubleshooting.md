@@ -24,7 +24,6 @@ Flow Production Tracking initialized
 2. Check the FPT Alias Engine log for error messages. The log file should be found at `%APPDATA%\Shotgun\Logs\tk-alias.log`. If there is no tk-alias.log file, that means the FPT Alias Plugin may have loaded, but it then failed to start the FPT Alias Engine.
 
 3. Check the FPT Alias plugin logs for error message. These logs are found in the folder `%APPDATA%\Autodesk\Alias\ShotGrid\plugin\logs`. There are three logs:
-
 * wsgi.log
 * sio_server.log
 * sio_client.log
