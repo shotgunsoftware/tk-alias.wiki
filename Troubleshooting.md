@@ -40,3 +40,28 @@ If the FPT Alias communication has started up successfully, you should see in th
 * Line 3: The client made a GET request to the server, and the server reported a successful 200 response.
 
 If only Line 1 is logged, then the server has started but has not received any connections. Check that your firewall settings allow incoming connections and traffic to the host and port number.
+
+4. Test if a simple HTTP client can connect to the server:
+
+a. Launch Alias
+
+b. Check the AppData/Roaming/Autodesk/Alias/ShotGrid/plugin/logs/wsgi.log file to see this gets logs:
+
+```
+(3692) wsgi starting up on http://127.0.0.1:8000/
+```
+
+c. Then open a python interpreter and run:
+
+```
+# May need to run python -m pip install requests
+import requests
+
+# Manually send a request to check if the server is running and can receive a new connection
+response = requests.get("http://127.0.0.1:8000/socket.io/?transport=polling&EIO=4")
+print(response)
+
+# Should see output <Response [200]> if server is started successfully and receiving connections
+```
+
+Note that if the port is different, you will need to replace `8000` with the port that is in the log message
