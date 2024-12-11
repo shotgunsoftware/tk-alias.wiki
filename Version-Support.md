@@ -10,7 +10,7 @@ The Alias toolkit engine uses the Python interpreter shipped with Flow Productio
 |  2.1.5 to 2.1.9   |  1.7.x             | 3.7.x
 |  2.2.0 to 2.2.1   |  1.7.x to v1.8.x   | 3.7.x, 3.9.x
 |  3.x.x            |  1.7.x to v1.9.x   | 3.7.x, 3.9.x, 3.10.x     
-|  4.x.x            |  1.7.x to v1.10.x  | 3.7.x, 3.9.x, 3.10.x, 3.11.x     
+|  4.x.x            |  1.8.x to v2.x.x   | 3.7.x, 3.9.x, 3.10.x, 3.11.x     
 
 Alias Versions
 ===============
@@ -38,6 +38,7 @@ Alias prior to 2024.0 did not use Qt. The Alias Engine (tk-alias) up until this 
 |  <= 2024     |  N/A       |  N/A                  | FPTR Desktop PySide Version                     
 |  2024.0 - 2024.1      |  5.15.0    |  PySide2 5.15.0       | FPTR Desktop PySide Version
 |  2025.0      |  6.2.10    |  PySide6 6.2.1        | FPTR Desktop PySide Version
+|  2025.1      |  6.5.5    |  PySide6 6.5.3        | FPTR Desktop PySide Version
 
 
 Updates
