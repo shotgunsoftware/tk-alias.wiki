@@ -25,7 +25,8 @@ The Alias Engine (tk-alias) and/or the Alias Framework (tk-framework-alias) requ
 | 2023   | >= 2.1.7            | >= 1.0.2
 | 2024   | >= 3.0.0            | >= 1.0.2         
 | 2024.1 | >= 3.0.0            | >= 1.2.0       
-| 2025   | >= 3.2.0            | >= 1.4.0        
+| 2025   | >= 3.2.0            | >= 1.4.0 
+| 2025.1 | >= 4.0.0            | >= 2.1.0
 
 
 Qt Versions
