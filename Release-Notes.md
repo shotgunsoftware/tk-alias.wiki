@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v4.1.3
+**2025-Jan-23**
+
+* Bug fix for running Background Publishing in Alias
+
 # v4.1.2
 **2024-Dec-06**
 
