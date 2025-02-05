@@ -69,11 +69,19 @@ Note that if the port is different, you will need to replace `8000` with the por
 Proxy Server Troubleshooting
 ------------------------------
 
-If you are running Flow Production Tracking with a proxy server, you may encounter issues with Alias. To troubleshoot, check the Alias prompt line for error messages, you may see this:
+If you are running Flow Production Tracking with a proxy server, you may encounter issues with Alias. To troubleshoot:
+
+1. Turn on "Advanced > Toggle Debug Logging" from Flow Production Tracking Desktop
+
+1. Launch Alias from Flow Production Tracking Desktop
+
+1. If you do not see a Python console window pop up after launching Alias, your proxy server may be causing Flow Production Tracking to fail.
+
+1. Check the Alias prompt line for error messages, if you see this error, your proxy server may be causing Flow Production Tracking to fail.
 
 ![alias-prompt-comm-failed](https://github.com/user-attachments/assets/5d4c80be-0cf8-46f8-aa27-011257ea72e8)
 
-**If you see this error, please contact support.**
+**If you are experiencing any of these issues, please contact support.**
 
 
 
