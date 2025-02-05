@@ -21,9 +21,9 @@ Starting client 'flow-production-tracking'...
 Flow Production Tracking initialized
 ```
 
-2. Check the FPT Alias Engine log for error messages. The log file should be found at `%APPDATA%\Shotgun\Logs\tk-alias.log`. If there is no tk-alias.log file, that means the FPT Alias Plugin may have loaded, but it then failed to start the FPT Alias Engine.
+1. Check the FPT Alias Engine log for error messages. The log file should be found at `%APPDATA%\Shotgun\Logs\tk-alias.log`. If there is no tk-alias.log file, that means the FPT Alias Plugin may have loaded, but it then failed to start the FPT Alias Engine.
 
-3. Check the FPT Alias plugin logs for error message. These logs are found in the folder `%APPDATA%\Autodesk\Alias\ShotGrid\plugin\logs`. There are three logs:
+1. Check the FPT Alias plugin logs for error message. These logs are found in the folder `%APPDATA%\Autodesk\Alias\ShotGrid\plugin\logs`. There are three logs:
 * wsgi.log
 * sio_server.log
 * sio_client.log
@@ -41,7 +41,7 @@ If the FPT Alias communication has started up successfully, you should see in th
 
 If only Line 1 is logged, then the server has started but has not received any connections. Check that your firewall settings allow incoming connections and traffic to the host and port number.
 
-4. Test if a simple HTTP client can connect to the server:
+1. Test if a simple HTTP client can connect to the server:
 
 a. Launch Alias
 
@@ -65,3 +65,15 @@ print(response)
 ```
 
 Note that if the port is different, you will need to replace `8000` with the port that is in the log message
+
+Proxy Server Troubleshooting
+------------------------------
+
+If you are running Flow Production Tracking with a proxy server, you may encounter issues with Alias. To troubleshoot, check the Alias prompt line for error messages, you may see this:
+
+![alias-prompt-comm-failed](https://github.com/user-attachments/assets/5d4c80be-0cf8-46f8-aa27-011257ea72e8)
+
+**If you see this error, please contact support.**
+
+
+
