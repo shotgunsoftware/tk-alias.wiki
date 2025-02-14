@@ -1,3 +1,18 @@
+Where to find error and log files
+==================================
+
+When experiencing any issues and you need support, please send the following files:
+
+1. The Flow Production Tracking Desktop log file: `%APPDATA%\Shotgun\Logs\tk-desktop.log`
+
+1. The Alias Engine log file: `%APPDATA%\Shotgun\Logs\tk-alias.log`
+
+1. The Alias integration log folder zipped up: `%APPDATA%\Autodesk\Alias\ShotGrid`
+
+1. If Alias launches, open the Alias prompt line history and take a screenshot
+
+Note that `%APPDATA%` is per user environment. The default location will be `C:\Users\<username>\AppData\Roaming`. You can see what this is set to by opening a Windows command line and typing `echo %APPDATA%`.
+
 Alias does not launch from FPT Desktop
 =============================================
 
