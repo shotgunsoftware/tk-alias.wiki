@@ -96,7 +96,15 @@ If you are running Flow Production Tracking with a proxy server, you may encount
 
 ![alias-prompt-comm-failed](https://github.com/user-attachments/assets/5d4c80be-0cf8-46f8-aa27-011257ea72e8)
 
+### How to resolve proxy server issues
+
+1. You can add `127.0.0.1` to your proxy exception settings. Note that this will allow Alias/FPT communication on localhost 127.0.0.1 to bypass your proxy server.
+
+1. Before start FPT Desktop, set the environment variable `SGTK_ENFORCE_PROXY_LOCALHOST` to `1` to enforce using any environment variables for proxy settings.
+
+
 **If you are experiencing any of these issues, please contact support.**
+
 
 
 
