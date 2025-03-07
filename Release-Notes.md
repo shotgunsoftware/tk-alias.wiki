@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v4.1.5
+**2025-Mar-07**
+
+* Fix proxy server handling and improve loader action performance
+
 # v4.1.4
 **2025-Feb-12**
 
